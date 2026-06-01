@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compare Philosophers - Philosopheria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu"><li><a href="index.html">Home</a></li><li><a href="index.html#philosophers">Philosophers</a></li><li><a href="schools.html">Schools</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="concepts.html">Concepts</a></li><li><a href="quotes.html">Quotes</a></li><li><a href="explore.html">Explore</a></li><li><a href="compare.html">Compare</a></li></ul>
+        </div>
+    </nav>
+
+    <header class="section-header">
+        <div class="container">
+            <h1 class="section-title">Compare Philosophers</h1>
+            <p class="section-subtitle">Explore similarities and differences between great thinkers</p>
+        </div>
+    </header>
+
+    <main class="compare-main">
+        <div class="container">
+            <div class="compare-controls">
+                <div class="selector-group">
+                    <label for="philosopher1">First Philosopher:</label>
+                    <select id="philosopher1" onchange="updateComparison()">
+                        <option value="plato">Plato</option>
+                        <option value="aristotle">Aristotle</option>
+                        <option value="locke">John Locke</option>
+                        <option value="rousseau">Jean-Jacques Rousseau</option>
+                        <option value="david-hume">David Hume</option>
+                        <option value="descartes">René Descartes</option>
+                        <option value="marx">Karl Marx</option>
+                        <option value="machiavelli">Niccolò Machiavelli</option>
+                    </select>
+                </div>
+                <div class="vs-divider">VS</div>
+                <div class="selector-group">
+                    <label for="philosopher2">Second Philosopher:</label>
+                    <select id="philosopher2" onchange="updateComparison()">
+                        <option value="aristotle">Aristotle</option>
+                        <option value="plato">Plato</option>
+                        <option value="rousseau">Jean-Jacques Rousseau</option>
+                        <option value="locke">John Locke</option>
+                        <option value="descartes">René Descartes</option>
+                        <option value="david-hume">David Hume</option>
+                        <option value="machiavelli">Niccolò Machiavelli</option>
+                        <option value="marx">Karl Marx</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Preset Comparisons -->
+            <div class="preset-comparisons">
+                <h3 class="preset-title">Popular Comparisons:</h3>
+                <div class="preset-buttons">
+                    <button class="preset-btn" onclick="setComparison('plato', 'aristotle')">Plato vs Aristotle</button>
+                    <button class="preset-btn" onclick="setComparison('locke', 'rousseau')">Locke vs Rousseau</button>
+                    <button class="preset-btn" onclick="setComparison('david-hume', 'descartes')">Hume vs Descartes</button>
+                    <button class="preset-btn" onclick="setComparison('marx', 'machiavelli')">Marx vs Machiavelli</button>
+                </div>
+            </div>
+
+            <div class="comparison-container">
+                <div class="comparison-side" id="side1">
+                    <div class="philosopher-header-compare">
+                        <h2 class="compare-name" id="name1">Plato</h2>
+                        <p class="compare-dates" id="dates1">428-348 BCE</p>
+                        <p class="compare-school" id="school1">Platonic Academy</p>
+                    </div>
+                </div>
+
+                <div class="comparison-divider">
+                    <span>VS</span>
+                </div>
+
+                <div class="comparison-side" id="side2">
+                    <div class="philosopher-header-compare">
+                        <h2 class="compare-name" id="name2">Aristotle</h2>
+                        <p class="compare-dates" id="dates2">384-322 BCE</p>
+                        <p class="compare-school" id="school2">Lyceum School</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Comparison Sections -->
+            <div class="comparison-sections">
+                <section class="compare-section">
+                    <h3 class="compare-section-title">Key Beliefs</h3>
+                    <div class="compare-content">
+                        <div class="compare-content-side" id="beliefs1"></div>
+                        <div class="compare-content-side" id="beliefs2"></div>
+                    </div>
+                </section>
+
+                <section class="compare-section">
+                    <h3 class="compare-section-title">Agreements</h3>
+                    <div class="agreements-box" id="agreements"></div>
+                </section>
+
+                <section class="compare-section">
+                    <h3 class="compare-section-title">Differences</h3>
+                    <div class="differences-box" id="differences"></div>
+                </section>
+
+                <section class="compare-section">
+                    <h3 class="compare-section-title">Influence</h3>
+                    <div class="compare-content">
+                        <div class="compare-content-side" id="influence1"></div>
+                        <div class="compare-content-side" id="influence2"></div>
+                    </div>
+                </section>
+
+                <section class="compare-section">
+                    <h3 class="compare-section-title">Famous Quotes</h3>
+                    <div class="compare-content">
+                        <div class="compare-content-side" id="quotes1"></div>
+                        <div class="compare-content-side" id="quotes2"></div>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="index.html#philosophers">Philosophers</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div>
+        </div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script src="scripts.js"></script>
+    <script>
+        const philosopherData = {
+            plato: {
+                name: 'Plato',
+                dates: '428-348 BCE',
+                school: 'Platonic Academy',
+                beliefs: [
+                    'Theory of Forms: Perfect, eternal Forms exist beyond the physical world',
+                    'The soul is immortal and has seen the Forms before birth',
+                    'Knowledge is recollection of what the soul already knows',
+                    'Philosopher-kings should rule in an ideal society',
+                    'Justice is when each part of the soul performs its proper function'
+                ],
+                influence: 'Founded the Academy, taught Aristotle, influenced Western philosophy for 2000+ years. His idealism shaped Christian theology and Renaissance thought.',
+                quotes: ['"The measure of a man is what he does with power"', '"Wise men speak because they have something to say"', '"The beginning is the most important part of the work"']
+            },
+            aristotle: {
+                name: 'Aristotle',
+                dates: '384-322 BCE',
+                school: 'Lyceum School',
+                beliefs: [
+                    'Forms exist within particular objects, not in a separate realm',
+                    'The soul is the form of the body, not a separate substance',
+                    'Knowledge comes from sensory experience and reason',
+                    'The best government is a mixed constitution',
+                    'Virtue is the mean between extremes in the Golden Mean'
+                ],
+                influence: 'Founded the Lyceum, taught Alexander the Great. Created logic, biology, and classification systems. His empiricism influenced medieval scholasticism and modern science.',
+                quotes: ['"We are what we repeatedly do"', '"Knowing yourself is the beginning of all wisdom"', '"Man is by nature a political animal"']
+            },
+            locke: {
+                name: 'John Locke',
+                dates: '1632-1704',
+                school: 'Empiricism',
+                beliefs: [
+                    'The mind is a tabula rasa at birth',
+                    'All knowledge comes from sensory experience',
+                    'Natural rights to life, liberty, and property exist independently of government',
+                    'Government legitimacy derives from consent of the governed',
+                    'People have the right to revolution against tyrannical government'
+                ],
+                influence: 'Father of liberalism, influenced American Declaration of Independence. His empiricism shaped Enlightenment thought and modern democratic theory.',
+                quotes: ['"Life, liberty, and property"', '"No man\'s knowledge here can go beyond his experience"']
+            },
+            rousseau: {
+                name: 'Jean-Jacques Rousseau',
+                dates: '1712-1778',
+                school: 'Social Contract Theory',
+                beliefs: [
+                    'Humans are naturally good but corrupted by society',
+                    'Legitimate government arises from the general will of the people',
+                    'Sovereignty belongs to the people collectively',
+                    'Education should follow the child\'s natural development',
+                    'Private property creates inequality and social problems'
+                ],
+                influence: 'Inspired the French Revolution and democratic movements. His educational theory influenced modern pedagogy.',
+                quotes: ['"Man is born free, and everywhere he is in chains"', '"Everything is good as it leaves the hands of the Author of things"']
+            },
+            'david-hume': {
+                name: 'David Hume',
+                dates: '1711-1776',
+                school: 'Empiricism',
+                beliefs: [
+                    'All ideas derive from sensory impressions',
+                    'Causation is a habit of mind, not a necessary connection',
+                    'Reason is the slave of the passions',
+                    'The self is a bundle of perceptions, not a unified entity',
+                    'Cannot derive "ought" from "is" (is-ought problem)'
+                ],
+                influence: 'His skepticism awakened Kant from "dogmatic slumber." Influenced philosophy of science, epistemology, and modern analytic philosophy.',
+                quotes: ['"Reason is, and ought only to be the slave of the passions"']
+            },
+            descartes: {
+                name: 'René Descartes',
+                dates: '1596-1650',
+                school: 'Rationalism',
+                beliefs: [
+                    'Reason, not senses, is the foundation of knowledge',
+                    'The mind contains innate ideas (God, mathematical truths)',
+                    '"I think, therefore I am" is the foundation of certainty',
+                    'Mind and body are distinct substances (dualism)',
+                    'God guarantees that our clear and distinct ideas correspond to reality'
+                ],
+                influence: 'Father of modern philosophy. Created coordinate geometry. His rationalism and method of doubt profoundly influenced subsequent philosophy and science.',
+                quotes: ['"I think, therefore I am"', '"I am accustomed to sleep and in my dreams to imagine the same things that lunatics imagine when awake"']
+            },
+            marx: {
+                name: 'Karl Marx',
+                dates: '1818-1883',
+                school: 'Marxism',
+                beliefs: [
+                    'Economic conditions determine social structures (historical materialism)',
+                    'Class struggle is the driving force of history',
+                    'Capitalism exploits workers through surplus value extraction',
+                    'Workers must overthrow capitalism to establish communism',
+                    '"From each according to his ability, to each according to his needs"'
+                ],
+                influence: 'Inspired communist revolutions worldwide. His analysis of capitalism influenced sociology, economics, and political theory. Changed the course of the 20th century.',
+                quotes: ['"Workers of the world, unite! You have nothing to lose but your chains!"', '"Religion is the opium of the people"']
+            },
+            machiavelli: {
+                name: 'Niccolò Machiavelli',
+                dates: '1469-1527',
+                school: 'Political Realism',
+                beliefs: [
+                    'Politics should be studied as it is, not as it ought to be',
+                    'It is better to be feared than loved if you cannot be both',
+                    'The ends justify the means when preserving power',
+                    'Rulers must adapt to changing circumstances (fortuna)',
+                    'Appearance matters more than reality in politics'
+                ],
+                influence: 'Father of modern political science. Separated politics from ethics. Influenced realpolitik and political leaders for centuries.',
+                quotes: ['"It is better to be feared than loved, if one cannot be both"', '"The ends justify the means"']
+            }
+        };
+
+        function setComparison(p1, p2) {
+            document.getElementById('philosopher1').value = p1;
+            document.getElementById('philosopher2').value = p2;
+            updateComparison();
+        }
+
+        function updateComparison() {
+            const p1 = document.getElementById('philosopher1').value;
+            const p2 = document.getElementById('philosopher2').value;
+            
+            const phil1 = philosopherData[p1];
+            const phil2 = philosopherData[p2];
+            
+            if (!phil1 || !phil2) return;
+            
+            // Update headers
+            document.getElementById('name1').textContent = phil1.name;
+            document.getElementById('dates1').textContent = phil1.dates;
+            document.getElementById('school1').textContent = phil1.school;
+            
+            document.getElementById('name2').textContent = phil2.name;
+            document.getElementById('dates2').textContent = phil2.dates;
+            document.getElementById('school2').textContent = phil2.school;
+            
+            // Update beliefs
+            document.getElementById('beliefs1').innerHTML = phil1.beliefs.map(b => `<li>${b}</li>`).join('');
+            document.getElementById('beliefs2').innerHTML = phil2.beliefs.map(b => `<li>${b}</li>`).join('');
+            
+            // Update influence
+            document.getElementById('influence1').innerHTML = `<p>${phil1.influence}</p>`;
+            document.getElementById('influence2').innerHTML = `<p>${phil2.influence}</p>`;
+            
+            // Update quotes
+            document.getElementById('quotes1').innerHTML = phil1.quotes.map(q => `<blockquote>"${q}"</blockquote>`).join('');
+            document.getElementById('quotes2').innerHTML = phil2.quotes.map(q => `<blockquote>"${q}"</blockquote>`).join('');
+            
+            // Find agreements and differences
+            const agreements = findAgreements(phil1, phil2);
+            const differences = findDifferences(phil1, phil2);
+            
+            document.getElementById('agreements').innerHTML = agreements.length > 0 
+                ? agreements.map(a => `<div class="agreement-item">✓ ${a}</div>`).join('')
+                : '<p>No clear agreements identified.</p>';
+                
+            document.getElementById('differences').innerHTML = differences.map(d => `<div class="difference-item">${d}</div>`).join('');
+        }
+
+        function findAgreements(phil1, phil2) {
+            const agreements = [];
+            const b1 = phil1.beliefs.map(b => b.toLowerCase());
+            const b2 = phil2.beliefs.map(b => b.toLowerCase());
+            
+            if (b1.some(b => b.includes('government') || b.includes('politic')) && b2.some(b => b.includes('government') || b.includes('politic'))) {
+                agreements.push('Both address political philosophy and governance');
+            }
+            
+            if (b1.some(b => b.includes('knowledge') || b.includes('epistemolo')) && b2.some(b => b.includes('knowledge') || b.includes('epistemolo'))) {
+                agreements.push('Both address theories of knowledge');
+            }
+            
+            if (b1.some(b => b.includes('soul') || b.includes('mind')) && b2.some(b => b.includes('soul') || b.includes('mind'))) {
+                agreements.push('Both address the nature of mind/soul');
+            }
+            
+            if (phil1.school === phil2.school) {
+                agreements.push(`Both belong to the ${phil1.school} tradition`);
+            }
+            
+            return agreements;
+        }
+
+        function findDifferences(phil1, phil2) {
+            const differences = [];
+            const b1 = phil1.beliefs;
+            const b2 = phil2.beliefs;
+            
+            differences.push(`<strong>${phil1.name} emphasizes:</strong> ${b1[0]}`);
+            differences.push(`<strong>${phil2.name} emphasizes:</strong> ${b2[0]}`);
+            
+            if (b1.some(b => b.includes('form') || b.includes('idea')) && !b2.some(b => b.includes('form') || b.includes('idea'))) {
+                differences.push(`${phil1.name} focuses on abstract Forms/Ideas, while ${phil2.name} does not`);
+            }
+            
+            if (b1.some(b => b.includes('experience') || b.includes('sensory')) && !b2.some(b => b.includes('experience') || b.includes('sensory'))) {
+                differences.push(`${phil1.name} emphasizes experience, while ${phil2.name} does not`);
+            }
+            
+            return differences;
+        }
+
+        // Initialize with Plato vs Aristotle
+        setComparison('plato', 'aristotle');
+    </script>
+</body>
+</html>

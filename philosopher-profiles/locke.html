@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Locke - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu"><li><a href="../index.html">Home</a></li><li><a href="../index.html#philosophers">Philosophers</a></li><li><a href="../schools.html">Schools</a></li><li><a href="../timeline.html">Timeline</a></li><li><a href="../concepts.html">Concepts</a></li><li><a href="../quotes.html">Quotes</a></li><li><a href="../explore.html">Explore</a></li><li><a href="../compare.html">Compare</a></li></ul>
+        </div>
+    </nav>
+
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">🔑</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">John Locke</h1>
+                    <p class="philosopher-dates">1632-1704</p>
+                    <p class="philosopher-epithet">Father of Liberalism</p>
+                    <div class="philosopher-school">Empiricism</div>
+                </div>
+            </div>
+            <div class="philosopher-actions"><button class="action-btn" onclick="toggleFavorite('John Locke', this)">☆ Favorite</button><button class="action-btn" onclick="shareProfile()">🔤 Share</button></div>
+        </div>
+    </header>
+
+    <nav class="breadcrumb"><div class="container"><a href="../index.html">Home</a> / <a href="../index.html#philosophers">Philosophers</a> / <span>John Locke</span></div></nav>
+
+    <main class="philosopher-content">
+        <div class="container">
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>John Locke was an English philosopher and physician, widely regarded as one of the most influential Enlightenment thinkers. His work on empiricism, political philosophy, and liberalism profoundly shaped modern Western thought.</p>
+                    <p>Born in Somerset, Locke studied at Oxford and became a physician. His political involvement led to exile in the Netherlands during the reign of James II. After the Glorious Revolution, his ideas influenced the new constitutional monarchy.</p>
+                    <p>Locke argued that the mind at birth is a tabula rasa (blank slate) and that knowledge comes from experience. In politics, he argued for natural rights to life, liberty, and property, and that governments derive legitimacy from the consent of the governed.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card"><h3>Tabula Rasa</h3><p>The mind at birth is a blank slate. All knowledge comes from experience - either sensation (external) or reflection (internal).</p></div>
+                    <div class="idea-card"><h3>Natural Rights</h3><p>All humans possess natural rights to life, liberty, and property. These rights exist independently of government and cannot be legitimately taken away.</p></div>
+                    <div class="idea-card"><h3>Social Contract</h3><p>Government exists by consent of the governed to protect natural rights. When government fails this purpose, people may legitimately overthrow it.</p></div>
+                    <div class="idea-card"><h3>Empiricism</h3><p>All ideas derive from experience. Simple ideas come directly from sensation or reflection; complex ideas are built by combining simple ideas.</p></div>
+                    <div class="idea-card"><h3>Religious Toleration</h3><p>Government should not impose religious belief. Separation of church and state and religious tolereration are essential for peace.</p></div>
+                    <div class="idea-card"><h3>Right to Revolution</h3><p>When government violates trust and threatens natural rights, citizens have the right to revolt and establish new government.</p></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item"><p class="quote-text">"Life, liberty, and property."</p><footer class="quote-author">— Two Treatises of Government</footer><div class="quote-actions"><button class="quote-action" onclick="copyQuote(this)">📋 Copy</button><button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button></div></blockquote>
+                    <blockquote class="quote-item"><p class="quote-text">"No man's knowledge here can go beyond his experience."</p><footer class="quote-author">— An Essay Concerning Human Understanding</footer><div class="quote-actions"><button class="quote-action" onclick="copyQuote(this)">📋 Copy</button><button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button></div></blockquote>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item"><h3>Two Treatises of Government</h3><p>Foundational liberal political philosophy, arguing for natural rights, limited government, and the right to revolution.</p></div>
+                    <div class="work-item"><h3>An Essay Concerning Human Understanding</h3><p>Locke's major epistemological work, establishing empiricism and the tabula rasa theory of mind.</p></div>
+                    <div class="work-item"><h3>A Letter Concerning Toleration</h3><p>Argument for religious toleration and separation of church and state.</p></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-year">1632</div><div class="timeline-content">Born in Somerset, England</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1689</div><div class="timeline-content">Publishes Two Treatises of Government</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1704</div><div class="timeline-content">Dies in Essex, England</div></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer"><div class="container"><div class="footer-content"><div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div></div><div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div></div></footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'locke':{visited:true,date:new Date().toISOString()}}));</script>
+    <script src="../scripts.js"></script><script src="philosopher-styles.css"></script>
+</body>
+</html>

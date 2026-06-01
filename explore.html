@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore - Philosopheria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu"><li><a href="index.html">Home</a></li><li><a href="index.html#philosophers">Philosophers</a></li><li><a href="schools.html">Schools</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="concepts.html">Concepts</a></li><li><a href="quotes.html">Quotes</a></li><li><a href="explore.html">Explore</a></li><li><a href="compare.html">Compare</a></li></ul>
+        </div>
+    </nav>
+
+    <header class="section-header">
+        <div class="container">
+            <h1 class="section-title">Explore</h1>
+            <p class="section-subtitle">Daily discoveries and philosophical inspiration</p>
+        </div>
+    </header>
+
+    <main class="explore-main">
+        <div class="container">
+            <div class="explore-grid">
+                <!-- Philosopher of the Day -->
+                <div class="explore-card featured-card">
+                    <h2 class="explore-title">🎭 Philosopher of the Day</h2>
+                    <div id="philosopherOfDay">
+                        <div class="explore-icon">🏛️</div>
+                        <h3 class="explore-name">Socrates</h3>
+                        <p class="explore-dates">470-399 BCE</p>
+                        <p class="explore-description">Father of Western philosophy, known for his Socratic method of questioning and his pursuit of wisdom through dialogue.</p>
+                        <a href="philosopher-profiles/socrates.html" class="explore-btn">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Quote of the Day -->
+                <div class="explore-card featured-card">
+                    <h2 class="explore-title">💭 Quote of the Day</h2>
+                    <div id="quoteOfDay">
+                        <span class="quote-icon">"</span>
+                        <blockquote class="explore-quote">The unexamined life is not worth living.</blockquote>
+                        <p class="explore-author">— Socrates</p>
+                        <div class="explore-actions">
+                            <button class="explore-action" onclick="copyQuote()">📋 Copy</button>
+                            <button class="explore-action" onclick="newQuote()">🔄 New Quote</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- School of the Day -->
+                <div class="explore-card">
+                    <h2 class="explore-title">📚 School of the Day</h2>
+                    <div id="schoolOfDay">
+                        <div class="explore-icon">🏔️</div>
+                        <h3 class="explore-name">Stoicism</h3>
+                        <p class="explore-description">Virtue is the highest good. We should accept what we cannot control and focus on our own character.</p>
+                        <a href="schools.html#stoicism" class="explore-btn">Explore School →</a>
+                    </div>
+                </div>
+
+                <!-- Concept of the Day -->
+                <div class="explore-card">
+                    <h2 class="explore-title">💡 Concept of the Day</h2>
+                    <div id="conceptOfDay">
+                        <div class="explore-icon">⚖️</div>
+                        <h3 class="explore-name">Ethics</h3>
+                        <p class="explore-description">The study of moral principles that govern human behavior - what is right and wrong, good and bad.</p>
+                        <a href="concepts.html#ethics" class="explore-btn">Explore Concept →</a>
+                    </div>
+                </div>
+
+                <!-- Historical Event -->
+                <div class="explore-card">
+                    <h2 class="explore-title">📜 Historical Event</h2>
+                    <div id="eventOfDay">
+                        <div class="explore-icon">🎭</div>
+                        <h3 class="explore-name">399 BCE</h3>
+                        <p class="explore-description">Socrates is executed by drinking hemlock after being found guilty of corrupting the youth and impiety.</p>
+                        <a href="philosopher-profiles/socrates.html" class="explore-btn">Learn More →</a>
+                    </div>
+                </div>
+
+                <!-- Recommended Reading -->
+                <div class="explore-card">
+                    <h2 class="explore-title">📖 Recommended Reading</h2>
+                    <div class="reading-recommendation">
+                        <h3 class="book-title">The Republic</h3>
+                        <p class="book-author">by Plato</p>
+                        <p class="book-description">Plato's magnum opus exploring justice, the ideal state, and the nature of reality through the allegory of the cave.</p>
+                        <a href="philosopher-profiles/plato.html" class="explore-btn">View Philosopher →</a>
+                    </div>
+                </div>
+
+                <!-- Quick Facts -->
+                <div class="explore-card">
+                    <h2 class="explore-title">🎯 Quick Fact</h2>
+                    <div class="fact-container">
+                        <p class="fact-text">Socrates never wrote anything down. All we know about him comes from the writings of his students, primarily Plato.</p>
+                    </div>
+                </div>
+
+                <!-- Activity -->
+                <div class="explore-card">
+                    <h2 class="explore-title">🎮 Daily Activity</h2>
+                    <div class="activity-container">
+                        <p class="activity-text">Pick a philosopher you've never studied and read one quote. Reflect on how it applies to your life today.</p>
+                        <a href="quotes.html" class="explore-btn">Browse Quotes →</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recently Viewed -->
+            <section class="recently-viewed">
+                <h2 class="section-title">Recently Viewed</h2>
+                <div id="recentlyViewedContainer" class="recently-viewed-grid">
+                    <p class="text-muted">Start exploring to build your history!</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="index.html#philosophers">Philosophers</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div>
+        </div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script src="scripts.js"></script>
+    <script>
+        const philosophers = [
+            { name: 'Socrates', dates: '470-399 BCE', description: 'Father of Western philosophy', icon: '🏛️', slug: 'socrates' },
+            { name: 'Plato', dates: '428-348 BCE', description: 'Theory of Forms and idealism', icon: '📜', slug: 'plato' },
+            { name: 'Aristotle', dates: '384-322 BCE', description: 'Logic and empirical science', icon: '🔬', slug: 'aristotle' },
+            { name: 'Buddha', dates: '563-483 BCE', description: 'Enlightenment and suffering', icon: '☸️', slug: 'buddha' },
+            { name: 'Descartes', dates: '1596-1650', description: '"I think, therefore I am"', icon: '💭', slug: 'descartes' },
+            { name: 'Kant', dates: '1724-1804', description: 'Categorical imperative', icon: '⚖️', slug: 'kant' },
+            { name: 'Nietzsche', dates: '1844-1900', description: 'Will to power and Übermensch', icon: '⚡', slug: 'nietzsche' },
+            { name: 'Simone de Beauvoir', dates: '1908-1986', description: 'Existentialism and feminism', icon: '✨', slug: 'simone-de-beauvoir' }
+        ];
+
+        const quotes = [
+            { text: 'The unexamined life is not worth living.', author: 'Socrates' },
+            { text: 'I think, therefore I am.', author: 'Descartes' },
+            { text: 'Man is born free, and everywhere he is in chains.', author: 'Rousseau' },
+            { text: 'The measure of a man is what he does with power.', author: 'Plato' },
+            { text: 'We are what we repeatedly do.', author: 'Aristotle' },
+            { text: 'Peace comes from within.', author: 'Buddha' },
+            { text: 'Act only according to that maxim whereby you can at the same time will that it should become a universal law.', author: 'Kant' }
+        ];
+
+        const schools = [
+            { name: 'Stoicism', description: 'Virtue is the highest good', icon: '🏔️', slug: 'stoicism' },
+            { name: 'Existentialism', description: 'Existence precedes essence', icon: '🌌', slug: 'existentialism' },
+            { name: 'Empiricism', description: 'Knowledge from experience', icon: '🔍', slug: 'empiricism' },
+            { name: 'Rationalism', description: 'Reason as source of knowledge', icon: '🧠', slug: 'rationalism' }
+        ];
+
+        const concepts = [
+            { name: 'Ethics', description: 'The study of moral principles', icon: '⚖️', slug: 'ethics' },
+            { name: 'Truth', description: 'Correspondence with reality', icon: '💡', slug: 'truth' },
+            { name: 'Freedom', description: 'Liberty and autonomy', icon: '🦅', slug: 'freedom' },
+            { name: 'Happiness', description: 'Well-being and flourishing', icon: '😊', slug: 'happiness' }
+        ];
+
+        const events = [
+            { year: '399 BCE', description: 'Socrates executed by hemlock', philosopher: 'socrates' },
+            { year: '1781', description: 'Kant publishes Critique of Pure Reason', philosopher: 'kant' },
+            { year: '1513', description: 'Machiavelli writes The Prince', philosopher: 'machiavelli' },
+            { year: '1962', description: 'Simone de Beauvoir publishes essential feminist works', philosopher: 'simone-de-beauvoir' }
+        ];
+
+        function getRandomPhilosopher() {
+            return philosophers[Math.floor(Math.random() * philosophers.length)];
+        }
+
+        function getRandomQuote() {
+            return quotes[Math.floor(Math.random() * quotes.length)];
+        }
+
+        function getRandomSchool() {
+            return schools[Math.floor(Math.random() * schools.length)];
+        }
+
+        function getRandomConcept() {
+            return concepts[Math.floor(Math.random() * concepts.length)];
+        }
+
+        function getRandomEvent() {
+            return events[Math.floor(Math.random() * events.length)];
+        }
+
+        function newQuote() {
+            const quote = getRandomQuote();
+            document.querySelector('.explore-quote').textContent = quote.text;
+            document.querySelector('.explore-author').textContent = '— ' + quote.author;
+        }
+
+        function copyQuote() {
+            const text = document.querySelector('.explore-quote').textContent;
+            const author = document.querySelector('.explore-author').textContent;
+            navigator.clipboard.writeText(`"${text}" ${author}`).then(() => {
+                alert('Quote copied!');
+            });
+        }
+
+        function loadRecentlyViewed() {
+            const progress = JSON.parse(localStorage.getItem('readingProgress') || '{}');
+            const container = document.getElementById('recentlyViewedContainer');
+            const visited = Object.keys(progress).slice(-4).reverse();
+            
+            if (visited.length === 0) {
+                container.innerHTML = '<p class="text-muted">Start exploring to build your history!</p>';
+                return;
+            }
+
+            container.innerHTML = visited.map(slug => {
+                const phil = philosophers.find(p => p.slug === slug);
+                if (!phil) return '';
+                return `
+                    <a href="philosopher-profiles/${slug}.html" class="recent-item">
+                        <span class="recent-icon">${phil.icon}</span>
+                        <span class="recent-name">${phil.name}</span>
+                    </a>
+                `;
+            }).join('');
+        }
+
+        // Initialize
+        loadRecentlyViewed();
+    </script>
+</body>
+</html>

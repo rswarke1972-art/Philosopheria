@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spinoza - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li><li><a href="../index.html#philosophers">Philosophers</a></li><li><a href="../schools.html">Schools</a></li><li><a href="../timeline.html">Timeline</a></li><li><a href="../concepts.html">Concepts</a></li><li><a href="../quotes.html">Quotes</a></li><li><a href="../explore.html">Explore</a></li><li><a href="../compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">🌿</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">Baruch Spinoza</h1>
+                    <p class="philosopher-dates">1632-1677</p>
+                    <p class="philosopher-epithet">Philosopher of Rationalism and Pantheism</p>
+                    <div class="philosopher-school">Rationalism</div>
+                </div>
+            </div>
+            <div class="philosopher-actions">
+                <button class="action-btn" onclick="toggleFavorite('Spinoza', this)">☆ Favorite</button>
+                <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="breadcrumb"><div class="container"><a href="../index.html">Home</a> / <a href="../index.html#philosophers">Philosophers</a> / <span>Spinoza</span></div></nav>
+
+    <main class="philosopher-content">
+        <div class="container">
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>Baruch Spinoza was a Dutch philosopher of Portuguese Sephardic origin, one of the great rationalists of 17th-century philosophy. His magnum opus "Ethics" established him as one of Western philosophy's most important thinkers.</p>
+                    <p>Born in Amsterdam to a Jewish merchant family, Spinoza received a rigorous religious education. His questioning of traditional beliefs led to his excommunication from the Jewish community at age 23, an unprecedented event.</p>
+                    <p>Spinoza supported himself as a lens grinder while developing his philosophical system. He lived a simple, austere life devoted to philosophical inquiry. His work challenged orthodox religious views, making him controversial in his time.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card"><h3>Pantheism</h3><p>God and Nature are identical. There is only one substance (God or Nature) of which everything is a mode or expression.</p></div>
+                    <div class="idea-card"><h3>Determinism</h3><p>Everything follows necessarily from the nature of God. There is no free will in the traditional sense, only the illusion of choice.</p></div>
+                    <div class="idea-card"><h3>Intellectual Love of God</h3><p>The highest good is understanding the necessity of nature and loving God, which leads to peace and freedom from passions.</p></div>
+                    <div class="idea-card"><h3>Conatus</h3><p>Each thing strives to persevere in its being. This striving is the essence of life and the basis of human desire.</p></div>
+                    <div class="idea-card"><h3>Geometric Method</h3><p>Philosophy should proceed with geometric precision, starting from definitions and axioms to deduce propositions.</p></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item"><p class="quote-text">"The highest activity a human being can attain is learning for understanding, because to understand is to be free."</p><footer class="quote-author">— Ethics</footer><div class="quote-actions"><button class="quote-action" onclick="copyQuote(this)">📋 Copy</button><button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button></div></blockquote>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item"><h3>Ethics</h3><p>Spinoza's masterpiece, written in geometric style, covering metaphysics, epistemology, psychology, and ethics.</p></div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-year">1632</div><div class="timeline-content">Born in Amsterdam</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1656</div><div class="timeline-content">Excommunicated from Jewish community</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1677</div><div class="timeline-content">Ethics published posthumously</div></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer"><div class="container"><div class="footer-content"><div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div></div><div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div></div></footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'spinoza':{visited:true,date:new Date().toISOString()}}));</script>
+    <script src="../scripts.js"></script><script src="philosopher-styles.css"></script>
+</body>
+</html>

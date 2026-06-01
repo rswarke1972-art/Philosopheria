@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Philosopheria</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu"><li><a href="index.html">Home</a></li><li><a href="index.html#philosophers">Philosophers</a></li><li><a href="schools.html">Schools</a></li><li><a href="timeline.html">Timeline</a></li><li><a href="concepts.html">Concepts</a></li><li><a href="quotes.html">Quotes</a></li><li><a href="explore.html">Explore</a></li><li><a href="compare.html">Compare</a></li></ul>
+        </div>
+    </nav>
+
+    <header class="section-header">
+        <div class="container">
+            <h1 class="section-title">Philosophy Timeline</h1>
+            <p class="section-subtitle">Journey through the history of human thought</p>
+        </div>
+    </header>
+
+    <main class="timeline-main">
+        <div class="container">
+            <div class="timeline-controls">
+                <button class="timeline-btn" onclick="scrollToEra('ancient')">Ancient Era</button>
+                <button class="timeline-btn" onclick="scrollToEra('classical')">Classical Greece</button>
+                <button class="timeline-btn" onclick="scrollToEra('roman')">Roman Era</button>
+                <button class="timeline-btn" onclick="scrollToEra('medieval')">Medieval Era</button>
+                <button class="timeline-btn" onclick="scrollToEra('renaissance')">Renaissance</button>
+                <button class="timeline-btn" onclick="scrollToEra('enlightenment')">Enlightenment</button>
+                <button class="timeline-btn" onclick="scrollToEra('modern')">Modern Philosophy</button>
+                <button class="timeline-btn" onclick="scrollToEra('contemporary')">Contemporary</button>
+            </div>
+
+            <!-- Ancient Era -->
+            <section class="era-section" id="ancient">
+                <h2 class="era-title">Ancient Era (600-400 BCE)</h2>
+                <p class="era-description">The birth of Western philosophy in ancient Greece</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">585 BCE</span>
+                        <span class="event-content">Thales predicts solar eclipse, beginning natural philosophy</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">563 BCE</span>
+                        <a href="philosopher-profiles/buddha.html" class="event-content">Buddha born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">540 BCE</span>
+                        <span class="event-content">Pythagoras establishes school in Southern Italy</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Classical Greece -->
+            <section class="era-section" id="classical">
+                <h2 class="era-title">Classical Greece (400-300 BCE)</h2>
+                <p class="era-description">The golden age of Greek philosophy</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">470 BCE</span>
+                        <a href="philosopher-profiles/socrates.html" class="event-content">Socrates born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">428 BCE</span>
+                        <a href="philosopher-profiles/plato.html" class="event-content">Plato born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">384 BCE</span>
+                        <a href="philosopher-profiles/aristotle.html" class="event-content">Aristotle born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">387 BCE</span>
+                        <span class="event-content">Plato founds the Academy</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">335 BCE</span>
+                        <span class="event-content">Aristotle founds the Lyceum</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">341 BCE</span>
+                        <a href="philosopher-profiles/epicurus.html" class="event-content">Epicurus born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">306 BCE</span>
+                        <span class="event-content">Epicurus founds The Garden</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Roman Era -->
+            <section class="era-section" id="roman">
+                <h2 class="era-title">Roman Era (300 BCE - 500 CE)</h2>
+                <p class="era-description">Philosophy spreads throughout the Roman Empire</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">300 BCE</span>
+                        <span class="event-content">Zeno founds Stoicism</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">50 CE</span>
+                        <span class="event-content">Philo of Alexandria synthesizes Judaism with Greek philosophy</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">355 CE</span>
+                        <a href="philosopher-profiles/hypatia.html" class="event-content">Hypatia born</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Medieval Era -->
+            <section class="era-section" id="medieval">
+                <h2 class="era-title">Medieval Era (500-1400)</h2>
+                <p class="era-description">Christian, Islamic, and Jewish philosophy flourish</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">529 CE</span>
+                        <span class="event-content">Boethius writes "The Consolation of Philosophy"</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1100 CE</span>
+                        <span class="event-content">Arabic translations of Greek texts influence Europe</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1225 CE</span>
+                        <span class="event-content">Thomas Aquinas born</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1200 CE</span>
+                        <span class="event-content">Moses Maimonides writes "Guide for the Perplexed"</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Renaissance -->
+            <section class="era-section" id="renaissance">
+                <h2 class="era-title">Renaissance (1400-1600)</h2>
+                <p class="era-description">Rebirth of classical learning and humanism</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">1469</span>
+                        <a href="philosopher-profiles/machiavelli.html" class="event-content">Machiavelli born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1513</span>
+                        <span class="event-content">Machiavelli writes "The Prince"</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1533</span>
+                        <span class="event-content">Montaigne born</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1561</span>
+                        <span class="event-content">Francis Bacon born</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Enlightenment -->
+            <section class="era-section" id="enlightenment">
+                <h2 class="era-title">Enlightenment (1600-1800)</h2>
+                <p class="era-description">Age of reason, science, and political revolution</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">1596</span>
+                        <a href="philosopher-profiles/descartes.html" class="event-content">Descartes born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1632</span>
+                        <a href="philosopher-profiles/spinoza.html" class="event-content">Spinoza born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1632</span>
+                        <a href="philosopher-profiles/locke.html" class="event-content">Locke born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1711</span>
+                        <a href="philosopher-profiles/david-hume.html" class="event-content">David Hume born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1712</span>
+                        <a href="philosopher-profiles/rousseau.html" class="event-content">Rousseau born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1724</span>
+                        <a href="philosopher-profiles/kant.html" class="event-content">Kant born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1781</span>
+                        <span class="event-content">Kant publishes "Critique of Pure Reason"</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Modern Philosophy -->
+            <section class="era-section" id="modern">
+                <h2 class="era-title">Modern Philosophy (1800-1950)</h2>
+                <p class="era-description">Industrial age, existentialism, and analytic philosophy</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">1788</span>
+                        <a href="philosopher-profiles/schopenhauer.html" class="event-content">Schopenhauer born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1818</span>
+                        <a href="philosopher-profiles/marx.html" class="event-content">Marx born</a></div>
+                    <div class="timeline-event">
+                        <span class="event-year">1844</span>
+                        <span class="event-content">Nietzsche born</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1908</span>
+                        <a href="philosopher-profiles/simone-de-beauvoir.html" class="event-content">Simone de Beauvoir born</a>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1905</span>
+                        <span class="event-content">Einstein publishes special relativity</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1921</span>
+                        <span class="event-content">Wittgenstein publishes "Tractatus"</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contemporary Thought -->
+            <section class="era-section" id="contemporary">
+                <h2 class="era-title">Contemporary Thought (1950-Present)</h2>
+                <p class="era-description">Postmodernism, cognitive science, and global philosophy</p>
+                <div class="era-timeline">
+                    <div class="timeline-event">
+                        <span class="event-year">1960</span>
+                        <span class="event-content">Post-structuralism emerges in France</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1970</span>
+                        <span class="event-content">Feminist philosophy gains prominence</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1980</span>
+                        <span class="event-content">Applied ethics expands (bioethics, environmental ethics)</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">1990</span>
+                        <span class="event-content">Philosophy of mind and cognitive science intersection</span>
+                    </div>
+                    <div class="timeline-event">
+                        <span class="event-year">2000</span>
+                        <span class="event-content">Global philosophy and cross-cultural dialogue</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="index.html#philosophers">Philosophers</a></li><li><a href="schools.html">Schools</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div>
+        </div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script src="scripts.js"></script>
+    <script>
+        function scrollToEra(era) {
+            const element = document.getElementById(era);
+            if (element) {
+                element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+    </script>
+</body>
+</html>

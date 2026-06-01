@@ -1,0 +1,430 @@
+/* ============================================
+   PHILOSOPHERIA - Philosopher Profile Styles
+   ============================================ */
+
+/* === Philosopher Header === */
+.philosopher-header {
+    background: linear-gradient(135deg, var(--charcoal) 0%, var(--dark-charcoal) 100%);
+    padding: var(--spacing-xxl) 0;
+    border-bottom: 2px solid var(--antique-gold);
+}
+
+.philosopher-hero {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xl);
+    margin-bottom: var(--spacing-lg);
+    flex-wrap: wrap;
+}
+
+.philosopher-hero-icon {
+    font-size: 6rem;
+    flex-shrink: 0;
+}
+
+.philosopher-hero-info {
+    flex: 1;
+}
+
+.philosopher-name {
+    font-family: var(--font-serif);
+    font-size: 3rem;
+    color: var(--antique-gold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.philosopher-dates {
+    font-size: 1.2rem;
+    color: var(--bronze);
+    margin-bottom: var(--spacing-xs);
+}
+
+.philosopher-epithet {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    margin-bottom: var(--spacing-sm);
+}
+
+.philosopher-school {
+    display: inline-block;
+    padding: var(--spacing-xs) var(--spacing-md);
+    background: rgba(201, 162, 39, 0.2);
+    border: 1px solid var(--antique-gold);
+    border-radius: var(--radius-md);
+    color: var(--antique-gold);
+    font-size: 0.9rem;
+}
+
+.philosopher-actions {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.action-btn {
+    padding: var(--spacing-sm) var(--spacing-md);
+    background: var(--charcoal);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    cursor: pointer;
+    transition: background var(--transition-fast), border-color var(--transition-fast);
+}
+
+.action-btn:hover {
+    background: var(--antique-gold);
+    border-color: var(--antique-gold);
+    color: var(--dark-charcoal);
+}
+
+/* === Breadcrumb === */
+.breadcrumb {
+    background: var(--dark-charcoal);
+    padding: var(--spacing-sm) 0;
+    border-bottom: 1px solid var(--bronze);
+}
+
+.breadcrumb .container {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+.breadcrumb a {
+    color: var(--antique-gold);
+    text-decoration: none;
+    transition: color var(--transition-fast);
+}
+
+.breadcrumb a:hover {
+    color: var(--bronze);
+}
+
+.breadcrumb span {
+    color: var(--text-muted);
+}
+
+/* === Philosopher Content === */
+.philosopher-content {
+    background: linear-gradient(180deg, var(--dark-charcoal) 0%, var(--charcoal) 100%);
+    padding: var(--spacing-xxl) 0;
+}
+
+.content-section {
+    margin-bottom: var(--spacing-xxl);
+    padding: var(--spacing-xl);
+    background: rgba(26, 26, 26, 0.5);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-xl);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+.content-section .section-title {
+    text-align: left;
+    font-size: 2rem;
+    margin-bottom: var(--spacing-lg);
+}
+
+.content-text p {
+    margin-bottom: var(--spacing-md);
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-primary);
+}
+
+/* === Ideas Grid === */
+.ideas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.idea-card {
+    background: linear-gradient(135deg, rgba(201, 162, 39, 0.1) 0%, rgba(205, 127, 50, 0.05) 100%);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.idea-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--antique-gold);
+}
+
+.idea-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    color: var(--antique-gold);
+    margin-bottom: var(--spacing-sm);
+}
+
+.idea-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* === Quotes Container === */
+.quotes-container {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.quote-item {
+    background: linear-gradient(135deg, rgba(201, 162, 39, 0.1) 0%, rgba(205, 127, 50, 0.05) 100%);
+    border-left: 4px solid var(--antique-gold);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    position: relative;
+}
+
+.quote-text {
+    font-family: var(--font-serif);
+    font-size: 1.4rem;
+    font-style: italic;
+    color: var(--text-primary);
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.6;
+}
+
+.quote-author {
+    font-size: 1rem;
+    color: var(--antique-gold);
+}
+
+.quote-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+    margin-top: var(--spacing-sm);
+}
+
+.quote-item .quote-action {
+    padding: var(--spacing-xs) var(--spacing-sm);
+    font-size: 1rem;
+}
+
+/* === Works List === */
+.works-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.work-item {
+    background: rgba(26, 26, 26, 0.5);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+    transition: border-color var(--transition-fast);
+}
+
+.work-item:hover {
+    border-color: var(--antique-gold);
+}
+
+.work-item h3 {
+    font-family: var(--font-serif);
+    font-size: 1.3rem;
+    color: var(--antique-gold);
+    margin-bottom: var(--spacing-xs);
+}
+
+.work-author {
+    font-size: 0.9rem;
+    color: var(--bronze);
+    margin-bottom: var(--spacing-sm);
+}
+
+.work-item p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* === Timeline === */
+.timeline {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    position: relative;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 80px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: var(--bronze);
+}
+
+.timeline-item {
+    display: flex;
+    gap: var(--spacing-lg);
+    position: relative;
+}
+
+.timeline-year {
+    width: 100px;
+    flex-shrink: 0;
+    text-align: right;
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--antique-gold);
+    font-weight: bold;
+}
+
+.timeline-content {
+    flex: 1;
+    padding-bottom: var(--spacing-lg);
+    border-left: 2px solid var(--bronze);
+    padding-left: var(--spacing-lg);
+    position: relative;
+}
+
+.timeline-content::before {
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 5px;
+    width: 10px;
+    height: 10px;
+    background: var(--antique-gold);
+    border-radius: 50%;
+}
+
+/* === Influence Content === */
+.influence-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.influence-item {
+    background: rgba(201, 162, 39, 0.05);
+    border-left: 3px solid var(--antique-gold);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+}
+
+.influence-item h3 {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--antique-gold);
+    margin-bottom: var(--spacing-xs);
+}
+
+.influence-item p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* === Related Philosophers === */
+.related-philosophers {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: var(--spacing-lg);
+}
+
+.related-philosopher-card {
+    background: linear-gradient(135deg, rgba(26, 26, 26, 0.9) 0%, rgba(13, 13, 13, 0.9) 100%);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-xl);
+    padding: var(--spacing-lg);
+    text-align: center;
+    text-decoration: none;
+    color: var(--text-primary);
+    transition: transform var(--transition-normal), border-color var(--transition-normal);
+}
+
+.related-philosopher-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--antique-gold);
+}
+
+.related-icon {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-sm);
+}
+
+.related-philosopher-card h3 {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--antique-gold);
+    margin-bottom: var(--spacing-xs);
+}
+
+.related-philosopher-card p {
+    font-size: 0.9rem;
+    color: var(--text-secondary);
+}
+
+/* === Reading List === */
+.reading-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+}
+
+.reading-item {
+    background: rgba(26, 26, 26, 0.5);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-lg);
+    padding: var(--spacing-lg);
+}
+
+.reading-item h3 {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    color: var(--antique-gold);
+    margin-bottom: var(--spacing-xs);
+}
+
+.reading-author {
+    font-size: 0.9rem;
+    color: var(--bronze);
+    margin-bottom: var(--spacing-sm);
+}
+
+.reading-item p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+/* === Mobile Responsive === */
+@media (max-width: 768px) {
+    .philosopher-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .philosopher-hero-icon {
+        font-size: 4rem;
+    }
+    
+    .philosopher-name {
+        font-size: 2rem;
+    }
+    
+    .philosopher-actions {
+        justify-content: center;
+    }
+    
+    .timeline::before {
+        left: 50px;
+    }
+    
+    .timeline-year {
+        width: 70px;
+        font-size: 1rem;
+    }
+    
+    .content-section {
+        padding: var(--spacing-md);
+    }
+    
+    .ideas-grid,
+    .related-philosophers {
+        grid-template-columns: 1fr;
+    }
+}

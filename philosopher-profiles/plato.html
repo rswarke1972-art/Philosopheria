@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plato - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#philosophers">Philosophers</a></li>
+                <li><a href="../schools.html">Schools</a></li>
+                <li><a href="../timeline.html">Timeline</a></li>
+                <li><a href="../concepts.html">Concepts</a></li>
+                <li><a href="../quotes.html">Quotes</a></li>
+                <li><a href="../explore.html">Explore</a></li>
+                <li><a href="../compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">📜</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">Plato</h1>
+                    <p class="philosopher-dates">428-348 BCE</p>
+                    <p class="philosopher-epithet">Philosopher of Forms and Idealism</p>
+                    <div class="philosopher-school">Platonic Academy</div>
+                </div>
+            </div>
+            <div class="philosopher-actions">
+                <button class="action-btn" onclick="toggleFavorite('Plato', this)">☆ Favorite</button>
+                <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> / <a href="../index.html#philosophers">Philosophers</a> / <span>Plato</span>
+        </div>
+    </nav>
+
+    <main class="philosopher-content">
+        <div class="container">
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>Plato was a philosopher in Classical Greece and the founder of the Platonic Academy, the first institution of higher learning in the Western world. He is widely considered the most pivotal figure in the development of philosophy, especially the Western tradition.</p>
+                    <p>Born into an aristocratic Athenian family, Plato was expected to enter politics. However, the execution of his teacher Socrates in 399 BCE profoundly affected him and turned him away from political life toward philosophy. He founded the Academy around 387 BCE, where Aristotle studied for nearly 20 years.</p>
+                    <p>Plato wrote approximately 36 dialogues featuring Socrates as the main character. These works cover topics ranging from ethics and politics to metaphysics and epistemology. His most famous works include "The Republic," which outlines his vision of an ideal society, and the allegory of the cave.</p>
+                    <p>Unlike Socrates, Plato developed a comprehensive philosophical system centered on his Theory of Forms, which posits that the physical world is a shadow of a perfect, non-material realm of Forms. This idea would influence Western philosophy for over two millennia.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card">
+                        <h3>Theory of Forms</h3>
+                        <p>The physical world is a shadow of a perfect, eternal realm of Forms (Ideas). Particular objects participate in these perfect Forms. The Form of the Good is the highest Form, giving being and intelligibility to all others.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>The Republic</h3>
+                        <p>Plato's vision of an ideal society ruled by philosopher-kings who have knowledge of the Forms. The soul and city are analogous, with three parts: rational (rulers), spirited (warriors), and appetitive (workers).</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Allegory of the Cave</h3>
+                        <p>Prisoners chained in a cave see only shadows on the wall and mistake them for reality. Philosophy is the ascent from the cave of ignorance to the sunlight of true knowledge.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Tripartite Soul</h3>
+                        <p>The soul has three parts: reason (seeking truth), spirit (seeking honor), and appetite (seeking pleasure). Justice occurs when each part performs its proper function under reason's rule.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Knowledge as Recollection</h3>
+                        <p>Learning is remembering what the soul knew before birth. The soul is immortal and has contemplated the Forms; education helps us recollect this innate knowledge.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Dialectic Method</h3>
+                        <p>Philosophical dialogue aimed at reaching truth through reasoned argument. The highest form of knowledge, leading from hypotheses to first principles and the Form of the Good.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"The measure of a man is what he does with power."</p>
+                        <footer class="quote-author">— The Republic</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"Wise men speak because they have something to say; fools because they have to say something."</p>
+                        <footer class="quote-author">— Attributed</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"The beginning is the most important part of the work."</p>
+                        <footer class="quote-author">— The Republic</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item">
+                        <h3>The Republic</h3>
+                        <p>Plato's magnum opus exploring justice, the ideal state, and the nature of reality. Features the allegory of the cave and the myth of the metals.</p>
+                    </div>
+                    <div class="work-item">
+                        <h3>Phaedo</h3>
+                        <p>Socrates' final dialogue discussing the immortality of the soul before his execution. Argues that the soul is simple, immortal, and seeks truth.</p>
+                    </div>
+                    <div class="work-item">
+                        <h3>Symposium</h3>
+                        <p>A drinking party discussion about the nature of love (Eros), culminating in Diotima's ladder of love from physical beauty to the Form of Beauty itself.</p>
+                    </div>
+                    <div class="work-item">
+                        <h3>Timaeus</h3>
+                        <p>Plato's cosmology, describing the creation of the universe by a divine craftsman (demiurge) according to eternal Forms.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">428 BCE</div>
+                        <div class="timeline-content">Born in Athens to aristocratic family</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">407 BCE</div>
+                        <div class="timeline-content">Becomes student of Socrates</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">399 BCE</div>
+                        <div class="timeline-content">Socrates executed; Plato turns from politics to philosophy</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">387 BCE</div>
+                        <div class="timeline-content">Founds the Academy in Athens</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">367 BCE</div>
+                        <div class="timeline-content">Aristotle joins the Academy as a student</div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-year">348 BCE</div>
+                        <div class="timeline-content">Dies in Athens at approximately 80 years old</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Related Philosophers</h2>
+                <div class="related-philosophers">
+                    <a href="socrates.html" class="related-philosopher-card">
+                        <div class="related-icon">🏛️</div>
+                        <h3>Socrates</h3>
+                        <p>Teacher and primary influence</p>
+                    </a>
+                    <a href="aristotle.html" class="related-philosopher-card">
+                        <div class="related-icon">🔬</div>
+                        <h3>Aristotle</h3>
+                        <p>Student and critic of Platonism</p>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../schools.html">Schools</a></li><li><a href="../timeline.html">Timeline</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div>
+        </div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'plato':{visited:true,date:new Date().toISOString()}}));</script>
+    <script src="../scripts.js"></script>
+    <script src="philosopher-styles.css"></script>
+</body>
+</html>

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Philosopheria - Explore Humanity's Greatest Minds. A digital atlas of philosophy and philosophers.">
+    <meta name="keywords" content="philosophy, philosophers, education, learning, Socrates, Plato, Aristotle">
+    <title>Philosopheria - Explore Humanity's Greatest Minds</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">📜</span>
+                <span class="logo-text">Philosopheria</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#philosophers">Philosophers</a></li>
+                <li><a href="schools.html">Schools</a></li>
+                <li><a href="timeline.html">Timeline</a></li>
+                <li><a href="concepts.html">Concepts</a></li>
+                <li><a href="quotes.html">Quotes</a></li>
+                <li><a href="explore.html">Explore</a></li>
+                <li><a href="compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="starfield" id="starfield"></div>
+        <div class="particles" id="particles"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">PHILOSOPHERIA</h1>
+            <p class="hero-subtitle">Explore the greatest thinkers in human history</p>
+            <div class="hero-search">
+                <input type="text" id="heroSearch" placeholder="Search philosophers, ideas, quotes...">
+                <button class="search-btn">🔍</button>
+            </div>
+            <div class="hero-features">
+                <div class="feature-card">
+                    <span class="feature-icon">👤</span>
+                    <span class="feature-text">16+ Philosophers</span>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">📚</span>
+                    <span class="feature-text">11 Schools</span>
+                </div>
+                <div class="feature-card">
+                    <span class="feature-icon">💭</span>
+                    <span class="feature-text">500+ Quotes</span>
+                </div>
+            </div>
+            <a href="#philosophers" class="cta-button">Start Learning</a>
+            <div class="featured-philosopher">
+                <p class="featured-label">Featured Philosopher</p>
+                <a href="philosopher-profiles/socrates.html" class="featured-link">
+                    <div class="featured-image">🏛️</div>
+                    <div class="featured-info">
+                        <h3>Socrates</h3>
+                        <p>"The unexamined life is not worth living"</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Philosophers Section -->
+    <section class="philosophers-section" id="philosophers">
+        <div class="container">
+            <h2 class="section-title">Great Philosophers</h2>
+            <p class="section-subtitle">Journey through the minds that shaped human thought</p>
+            
+            <div class="philosophers-grid">
+                <a href="philosopher-profiles/socrates.html" class="philosopher-card">
+                    <div class="philosopher-icon">🏛️</div>
+                    <h3>Socrates</h3>
+                    <p class="philosopher-era">470-399 BCE</p>
+                    <p class="philosopher-brief">Father of Western philosophy</p>
+                </a>
+                
+                <a href="philosopher-profiles/plato.html" class="philosopher-card">
+                    <div class="philosopher-icon">📜</div>
+                    <h3>Plato</h3>
+                    <p class="philosopher-era">428-348 BCE</p>
+                    <p class="philosopher-brief">Theory of Forms</p>
+                </a>
+                
+                <a href="philosopher-profiles/aristotle.html" class="philosopher-card">
+                    <div class="philosopher-icon">🔬</div>
+                    <h3>Aristotle</h3>
+                    <p class="philosopher-era">384-322 BCE</p>
+                    <p class="philosopher-brief">Logic and empirical science</p>
+                </a>
+                
+                <a href="philosopher-profiles/hypatia.html" class="philosopher-card">
+                    <div class="philosopher-icon">🔭</div>
+                    <h3>Hypatia</h3>
+                    <p class="philosopher-era">355-415 CE</p>
+                    <p class="philosopher-brief">Mathematician and philosopher</p>
+                </a>
+                
+                <a href="philosopher-profiles/buddha.html" class="philosopher-card">
+                    <div class="philosopher-icon">☸️</div>
+                    <h3>Buddha</h3>
+                    <p class="philosopher-era">563-483 BCE</p>
+                    <p class="philosopher-brief">Enlightenment and suffering</p>
+                </a>
+                
+                <a href="philosopher-profiles/machiavelli.html" class="philosopher-card">
+                    <div class="philosopher-icon">👑</div>
+                    <h3>Machiavelli</h3>
+                    <p class="philosopher-era">1469-1527</p>
+                    <p class="philosopher-brief">Political realism</p>
+                </a>
+                
+                <a href="philosopher-profiles/spinoza.html" class="philosopher-card">
+                    <div class="philosopher-icon">🌿</div>
+                    <h3>Spinoza</h3>
+                    <p class="philosopher-era">1632-1677</p>
+                    <p class="philosopher-brief">Pantheism and ethics</p>
+                </a>
+                
+                <a href="philosopher-profiles/epicurus.html" class="philosopher-card">
+                    <div class="philosopher-icon">🌸</div>
+                    <h3>Epicurus</h3>
+                    <p class="philosopher-era">341-270 BCE</p>
+                    <p class="philosopher-brief">Pleasure and happiness</p>
+                </a>
+                
+                <a href="philosopher-profiles/simone-de-beauvoir.html" class="philosopher-card">
+                    <div class="philosopher-icon">✨</div>
+                    <h3>Simone de Beauvoir</h3>
+                    <p class="philosopher-era">1908-1986</p>
+                    <p class="philosopher-brief">Existentialism and feminism</p>
+                </a>
+                
+                <a href="philosopher-profiles/david-hume.html" class="philosopher-card">
+                    <div class="philosopher-icon">🎭</div>
+                    <h3>David Hume</h3>
+                    <p class="philosopher-era">1711-1776</p>
+                    <p class="philosopher-brief">Empiricism and skepticism</p>
+                </a>
+                
+                <a href="philosopher-profiles/descartes.html" class="philosopher-card">
+                    <div class="philosopher-icon">💭</div>
+                    <h3>René Descartes</h3>
+                    <p class="philosopher-era">1596-1650</p>
+                    <p class="philosopher-brief">"I think, therefore I am"</p>
+                </a>
+                
+                <a href="philosopher-profiles/kant.html" class="philosopher-card">
+                    <div class="philosopher-icon">⚖️</div>
+                    <h3>Immanuel Kant</h3>
+                    <p class="philosopher-era">1724-1804</p>
+                    <p class="philosopher-brief">Categorical imperative</p>
+                </a>
+                
+                <a href="philosopher-profiles/rousseau.html" class="philosopher-card">
+                    <div class="philosopher-icon">🗳️</div>
+                    <h3>Jean-Jacques Rousseau</h3>
+                    <p class="philosopher-era">1712-1778</p>
+                    <p class="philosopher-brief">Social contract theory</p>
+                </a>
+                
+                <a href="philosopher-profiles/marx.html" class="philosopher-card">
+                    <div class="philosopher-icon">⚒️</div>
+                    <h3>Karl Marx</h3>
+                    <p class="philosopher-era">1818-1883</p>
+                    <p class="philosopher-brief">Historical materialism</p>
+                </a>
+                
+                <a href="philosopher-profiles/locke.html" class="philosopher-card">
+                    <div class="philosopher-icon">🔑</div>
+                    <h3>John Locke</h3>
+                    <p class="philosopher-era">1632-1704</p>
+                    <p class="philosopher-brief">Tabula rasa and rights</p>
+                </a>
+                
+                <a href="philosopher-profiles/schopenhauer.html" class="philosopher-card">
+                    <div class="philosopher-icon">🌊</div>
+                    <h3>Arthur Schopenhauer</h3>
+                    <p class="philosopher-era">1788-1860</p>
+                    <p class="philosopher-brief">Will and suffering</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quote of the Day Section -->
+    <section class="quote-section">
+        <div class="container">
+            <div class="quote-card featured-quote">
+                <span class="quote-icon">"</span>
+                <blockquote>
+                    <p class="quote-text">The only true wisdom is in knowing you know nothing.</p>
+                    <footer class="quote-author">— Socrates</footer>
+                </blockquote>
+                <div class="quote-actions">
+                    <button class="quote-action" onclick="copyQuote(this)" title="Copy quote">📋</button>
+                    <button class="quote-action" onclick="shareQuote(this)" title="Share quote">🔗</button>
+                    <button class="quote-action" onclick="favoriteQuote(this)" title="Add to favorites">⭐</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Schools Preview -->
+    <section class="schools-preview">
+        <div class="container">
+            <h2 class="section-title">Philosophy Schools</h2>
+            <p class="section-subtitle">Explore different traditions of thought</p>
+            
+            <div class="schools-grid">
+                <a href="schools.html#stoicism" class="school-card">
+                    <div class="school-icon">🏔️</div>
+                    <h3>Stoicism</h3>
+                    <p>Virtue is the highest good</p>
+                </a>
+                
+                <a href="schools.html#existentialism" class="school-card">
+                    <div class="school-icon">🌌</div>
+                    <h3>Existentialism</h3>
+                    <p>Existence precedes essence</p>
+                </a>
+                
+                <a href="schools.html#empiricism" class="school-card">
+                    <div class="school-icon">🔍</div>
+                    <h3>Empiricism</h3>
+                    <p>Knowledge from experience</p>
+                </a>
+                
+                <a href="schools.html#rationalism" class="school-card">
+                    <div class="school-icon">🧠</div>
+                    <h3>Rationalism</h3>
+                    <p>Reason as source of knowledge</p>
+                </a>
+            </div>
+            
+            <div class="text-center">
+                <a href="schools.html" class="secondary-button">View All Schools</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept Explorer Preview -->
+    <section class="concepts-preview">
+        <div class="container">
+            <h2 class="section-title">Explore Concepts</h2>
+            <p class="section-subtitle">Understand fundamental philosophical ideas</p>
+            
+            <div class="concepts-grid">
+                <a href="concepts.html#ethics" class="concept-card">
+                    <span class="concept-emoji">⚖️</span>
+                    <h3>Ethics</h3>
+                </a>
+                
+                <a href="concepts.html#truth" class="concept-card">
+                    <span class="concept-emoji">💡</span>
+                    <h3>Truth</h3>
+                </a>
+                
+                <a href="concepts.html#justice" class="concept-card">
+                    <span class="concept-emoji">⚖️</span>
+                    <h3>Justice</h3>
+                </a>
+                
+                <a href="concepts.html#freedom" class="concept-card">
+                    <span class="concept-emoji">🦅</span>
+                    <h3>Freedom</h3>
+                </a>
+                
+                <a href="concepts.html#happiness" class="concept-card">
+                    <span class="concept-emoji">😊</span>
+                    <h3>Happiness</h3>
+                </a>
+                
+                <a href="concepts.html#consciousness" class="concept-card">
+                    <span class="concept-emoji">🧬</span>
+                    <h3>Consciousness</h3>
+                </a>
+            </div>
+            
+            <div class="text-center">
+                <a href="concepts.html" class="secondary-button">Explore All Concepts</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Philosopheria</h4>
+                    <p>Explore Humanity's Greatest Minds</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#philosophers">Philosophers</a></li>
+                        <li><a href="schools.html">Schools</a></li>
+                        <li><a href="timeline.html">Timeline</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="quotes.html">Quotes</a></li>
+                        <li><a href="concepts.html">Concepts</a></li>
+                        <li><a href="explore.html">Explore</a></li>
+                        <li><a href="compare.html">Compare</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Philosopheria. A Digital Atlas of Philosophy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">↑</button>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

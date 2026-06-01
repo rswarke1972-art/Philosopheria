@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Socrates - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-icon">📜</span>
+                <span class="logo-text">Philosopheria</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#philosophers">Philosophers</a></li>
+                <li><a href="../schools.html">Schools</a></li>
+                <li><a href="../timeline.html">Timeline</a></li>
+                <li><a href="../concepts.html">Concepts</a></li>
+                <li><a href="../quotes.html">Quotes</a></li>
+                <li><a href="../explore.html">Explore</a></li>
+                <li><a href="../compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Philosopher Header -->
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">🏛️</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">Socrates</h1>
+                    <p class="philosopher-dates">470-399 BCE</p>
+                    <p class="philosopher-epithet">Father of Western Philosophy</p>
+                    <div class="philosopher-school">Athenian Philosophy</div>
+                </div>
+            </div>
+            <div class="philosopher-actions">
+                <button class="action-btn" onclick="toggleFavorite('Socrates', this)">☆ Favorite</button>
+                <button class="action-btn" onclick="openReadingMode()">📖 Reading Mode</button>
+                <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> / 
+            <a href="../index.html#philosophers">Philosophers</a> / 
+            <span>Socrates</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="philosopher-content">
+        <div class="container">
+            <!-- Biography Section -->
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>Socrates was a classical Greek philosopher credited as one of the founders of Western philosophy. He is an enigmatic figure known chiefly through the accounts of later classical writers, especially the writings of his students Plato and Xenophon and the plays of his contemporary Aristophanes.</p>
+                    
+                    <p>Born in Athens to a stonemason and a midwife, Socrates received a basic Greek education and learned his father's craft at a young age. He served as a hoplite (heavy infantryman) in the Peloponnesian War, where he demonstrated exceptional courage and endurance.</p>
+                    
+                    <p>Unlike many philosophers of his time, Socrates wrote nothing himself. Instead, his philosophy and life are known through the works of his students, particularly Plato, who presented Socrates as the central character in his dialogues. This has led to what scholars call the "Socratic problem" - determining which ideas belong to the historical Socrates and which are Plato's own.</p>
+                    
+                    <p>Socrates spent his days in the agora (public square) of Athens, engaging citizens in philosophical discussions. He would question people about concepts like justice, courage, and virtue, exposing contradictions in their beliefs through his famous Socratic method.</p>
+                    
+                    <p>In 399 BCE, at the age of 70, Socrates was charged with corrupting the youth of Athens and impiety (not believing in the city's gods). After a trial that lasted a day, he was found guilty by a jury of 501 citizens and sentenced to death by drinking hemlock. He accepted his sentence calmly, discussing philosophy with his friends until the end.</p>
+                </div>
+            </section>
+
+            <!-- Historical Context -->
+            <section class="content-section">
+                <h2 class="section-title">Historical Context</h2>
+                <div class="content-text">
+                    <p>Socrates lived during the Golden Age of Athens, a period of unprecedented cultural and intellectual achievement following the Greek victory over Persia. This was the era when the Parthenon was built, when Sophocles and Euripides wrote their plays, and when democracy flourished in Athens.</p>
+                    
+                    <p>However, this golden age was ending during Socrates' lifetime. The Peloponnesian War (431-404 BCE) between Athens and Sparta devastated Athens and led to the overthrow of its democracy. Socrates lived through the triumph of Athenian democracy, its catastrophic defeat, the brief rule of the Thirty Tyrants, and the restoration of democracy.</p>
+                    
+                    <p>The intellectual climate of Athens during Socrates' time was dominated by the Sophists - traveling teachers who taught rhetoric and argumentation for money. The Sophists were relativists who believed that truth was subjective and that the art of persuasion was more important than philosophical truth. Socrates opposed their approach, seeking objective moral truths rather than rhetorical victories.</p>
+                    
+                    <p>Socrates' execution must be understood against the background of post-war Athens. The democracy had recently been restored after the rule of the Thirty Tyrants, several of whom were associates of Socrates. Many Athenians blamed Socrates for corrupting Alcibiades and Critias, two of his followers who had betrayed Athens. His trial was as much political as it was philosophical.</p>
+                </div>
+            </section>
+
+            <!-- Core Ideas -->
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card">
+                        <h3>The Socratic Method</h3>
+                        <p>A form of cooperative argumentative dialogue that stimulates critical thinking. Socrates would ask probing questions to expose contradictions in his interlocutors' beliefs, leading them to realize their own ignorance and arrive at deeper understanding.</p>
+                    </div>
+                    
+                    <div class="idea-card">
+                        <h3>Ethical Intellectualism</h3>
+                        <p>Socrates believed that knowledge is virtue and ignorance is vice. If people truly know what is good, they will do what is good. Wrong action results from ignorance of what is truly good.</p>
+                    </div>
+                    
+                    <div class="idea-card">
+                        <h3>The Examined Life</h3>
+                        <p>"The unexamined life is not worth living." Socrates argued that philosophical self-examination is essential for a meaningful life. Without questioning our beliefs and values, we live in ignorance.</p>
+                    </div>
+                    
+                    <div class="idea-card">
+                        <h3>Divine Sign</h3>
+                        <p>Socrates claimed to have a personal divine sign (daimonion) that warned him against certain actions but never commanded him to do anything. This inner voice guided his moral decisions.</p>
+                    </div>
+                    
+                    <div class="idea-card">
+                        <h3>Soul Care</h3>
+                        <p>Socrates emphasized caring for the soul (psyche) over the body and material possessions. The health of the soul through wisdom and virtue was the highest good.</p>
+                    </div>
+                    
+                    <div class="idea-card">
+                        <h3>Definition of Virtue</h3>
+                        <p>Socrates sought universal definitions of ethical concepts like justice, courage, and piety. He believed these virtues were forms of knowledge and could be discovered through reason.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Famous Quotes -->
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"The unexamined life is not worth living."</p>
+                        <footer class="quote-author">— Apology</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"I know that I know nothing."</p>
+                        <footer class="quote-author">— Apology</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"There is only one good, knowledge, and one evil, ignorance."</p>
+                        <footer class="quote-author">— Apology</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"By all means marry; if you get a good wife, you'll be happy. If you get a bad one, you'll become a philosopher."</p>
+                        <footer class="quote-author">— Attributed</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"True knowledge comes to each of us when we realize how little we understand about life, ourselves, and the world around us."</p>
+                        <footer class="quote-author">— Attributed</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                </div>
+            </section>
+
+            <!-- Important Works -->
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item">
+                        <h3>Apology</h3>
+                        <p class="work-author">by Plato</p>
+                        <p>Socrates' defense speech at his trial, where he argues that philosophy is the highest pursuit and refuses to abandon his mission even under threat of death.</p>
+                    </div>
+                    
+                    <div class="work-item">
+                        <h3>Crito</h3>
+                        <p class="work-author">by Plato</p>
+                        <p>A dialogue in prison before Socrates' execution, discussing whether Socrates should escape. He argues that one must obey just laws even when they lead to unjust outcomes.</p>
+                    </div>
+                    
+                    <div class="work-item">
+                        <h3>Phaedo</h3>
+                        <p class="work-author">by Plato</p>
+                        <p>Depicts Socrates' final conversation before drinking hemlock, discussing the immortality of the soul and the philosopher's attitude toward death.</p>
+                    </div>
+                    
+                    <div class="work-item">
+                        <h3>Memorabilia</h3>
+                        <p class="work-author">by Xenophon</p>
+                        <p>A collection of Socratic conversations and reminiscences, presenting a different portrait of Socrates than Plato's dialogues.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline -->
+            <section class="content-section">
+                <h2 class="section-title">Life Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-year">470 BCE</div>
+                        <div class="timeline-content">Born in Athens to Sophroniscus (stonemason) and Phaenarete (midwife)</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">450s BCE</div>
+                        <div class="timeline-content">Begins philosophical questioning in Athens' agora</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">432 BCE</div>
+                        <div class="timeline-content">Fights in the Battle of Potidaea during Peloponnesian War</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">424 BCE</div>
+                        <div class="timeline-content">Fights in the Battle of Delium, displays legendary courage</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">423 BCE</div>
+                        <div class="timeline-content">Portrayed as a character in Aristophanes' comedy "The Clouds"</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">415 BCE</div>
+                        <div class="timeline-content">His student Alcibiades leads the disastrous Sicilian Expedition</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">404 BCE</div>
+                        <div class="timeline-content">End of Peloponnesian War; rule of the Thirty Tyrants includes Socrates' associates</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">399 BCE</div>
+                        <div class="timeline-content">Tried and convicted of corrupting youth and impiety; sentenced to death</div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-year">399 BCE</div>
+                        <div class="timeline-content">Executed by drinking hemlock at age 70</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Influence -->
+            <section class="content-section">
+                <h2 class="section-title">Influence on Later Thinkers</h2>
+                <div class="influence-content">
+                    <div class="influence-item">
+                        <h3>Plato</h3>
+                        <p>Socrates' most famous student, who made Socrates the central character of his philosophical dialogues and developed Socratic ideas into a comprehensive philosophical system.</p>
+                    </div>
+                    
+                    <div class="influence-item">
+                        <h3>Aristotle</h3>
+                        <p>Plato's student who was influenced by Socrates through Plato's works. Aristotle developed logic and empirical science while building on Socratic ethical foundations.</p>
+                    </div>
+                    
+                    <div class="influence-item">
+                        <h3>The Stoics</h3>
+                        <p>Stoic philosophers like Epictetus and Marcus Aurelius embraced Socratic ethics and the importance of living according to reason and virtue.</p>
+                    </div>
+                    
+                    <div class="influence-item">
+                        <h3>Skepticism</h3>
+                        <p>The Academic Skeptics, led by Arcesilaus and Carneades, drew on Socratic questioning as the foundation for their philosophical doubt.</p>
+                    </div>
+                    
+                    <div class="influence-item">
+                        <h3>Christian Philosophers</h3>
+                        <p>Early Christian thinkers like Justin Martyr and Clement of Alexandria saw parallels between Socrates and Jesus, viewing Socrates as a "Christian before Christ."</p>
+                    </div>
+                    
+                    <div class="influence-item">
+                        <h3>Modern Philosophy</h3>
+                        <p>Kierkegaard, Nietzsche, and many modern philosophers have engaged deeply with Socrates as a model of philosophical integrity and questioning.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Related Philosophers -->
+            <section class="content-section">
+                <h2 class="section-title">Related Philosophers</h2>
+                <div class="related-philosophers">
+                    <a href="plato.html" class="related-philosopher-card">
+                        <div class="related-icon">📜</div>
+                        <h3>Plato</h3>
+                        <p>Student and primary source of Socratic philosophy</p>
+                    </a>
+                    
+                    <a href="aristotle.html" class="related-philosopher-card">
+                        <div class="related-icon">🔬</div>
+                        <h3>Aristotle</h3>
+                        <p>Grand-student through Plato</p>
+                    </a>
+                    
+                    <a href="epicurus.html" class="related-philosopher-card">
+                        <div class="related-icon">🌸</div>
+                        <h3>Epicurus</h3>
+                        <p>Later Greek philosopher with different approach</p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- Recommended Reading -->
+            <section class="content-section">
+                <h2 class="section-title">Recommended Reading</h2>
+                <div class="reading-list">
+                    <div class="reading-item">
+                        <h3>The Trial and Death of Socrates</h3>
+                        <p class="reading-author">Plato</p>
+                        <p>Includes Euthyphro, Apology, Crito, and Phaedo - essential reading for understanding Socrates.</p>
+                    </div>
+                    
+                    <div class="reading-item">
+                        <h3>The Socratic Dialogues</h3>
+                        <p class="reading-author">Plato</p>
+                        <p>Early dialogues like Meno, Gorgias, and Protagoras showcase the Socratic method in action.</p>
+                    </div>
+                    
+                    <div class="reading-item">
+                        <h3>Socrates: Ironist and Moral Philosopher</h3>
+                        <p class="reading-author">Gregory Vlastos</p>
+                        <p>A modern scholarly analysis distinguishing the historical Socrates from Plato's philosophical development.</p>
+                    </div>
+                    
+                    <div class="reading-item">
+                        <h3>The Philosophy of Socrates</h3>
+                        <p class="reading-author">Thomas C. Brickhouse and Nicholas D. Smith</p>
+                        <p>Comprehensive examination of Socratic philosophy based on historical sources.</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Philosopheria</h4>
+                    <p>Explore Humanity's Greatest Minds</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#philosophers">Philosophers</a></li>
+                        <li><a href="../schools.html">Schools</a></li>
+                        <li><a href="../timeline.html">Timeline</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="../quotes.html">Quotes</a></li>
+                        <li><a href="../concepts.html">Concepts</a></li>
+                        <li><a href="../explore.html">Explore</a></li>
+                        <li><a href="../compare.html">Compare</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Philosopheria. A Digital Atlas of Philosophy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">↑</button>
+
+    <script>
+        // Save progress
+        localStorage.setItem('readingProgress', JSON.stringify({
+            ...JSON.parse(localStorage.getItem('readingProgress') || '{}'),
+            'socrates': { visited: true, date: new Date().toISOString() }
+        }));
+    </script>
+    <script src="../scripts.js"></script>
+</body>
+</html>

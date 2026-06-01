@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Machiavelli - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo"><span class="logo-icon">📜</span><span class="logo-text">Philosopheria</span></a>
+            <button class="nav-toggle"><span></span><span></span><span></span></button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#philosophers">Philosophers</a></li>
+                <li><a href="../schools.html">Schools</a></li>
+                <li><a href="../timeline.html">Timeline</a></li>
+                <li><a href="../concepts.html">Concepts</a></li>
+                <li><a href="../quotes.html">Quotes</a></li>
+                <li><a href="../explore.html">Explore</a></li>
+                <li><a href="../compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">👑</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">Niccolò Machiavelli</h1>
+                    <p class="philosopher-dates">1469-1527</p>
+                    <p class="philosopher-epithet">Father of Modern Political Science</p>
+                    <div class="philosopher-school">Political Realism</div>
+                </div>
+            </div>
+            <div class="philosopher-actions">
+                <button class="action-btn" onclick="toggleFavorite('Machiavelli', this)">☆ Favorite</button>
+                <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+            </div>
+        </div>
+    </header>
+
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> / <a href="../index.html#philosophers">Philosophers</a> / <span>Machiavelli</span>
+        </div>
+    </nav>
+
+    <main class="philosopher-content">
+        <div class="container">
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>Niccolò Machiavelli was an Italian Renaissance diplomat, philosopher, and writer best known for his political treatise "The Prince." He is often called the father of modern political science and political philosophy.</p>
+                    <p>Born in Florence, Machiavelli served as a senior official in the Florentine Republic with diplomatic responsibilities throughout Italy and Europe. His observations of political power dynamics formed the basis of his political theories.</p>
+                    <p>When the Medici family returned to power in 1512, Machiavelli was dismissed, imprisoned, tortured, and exiled to his farm. During this period, he wrote "The Prince," dedicating it to Lorenzo de' Medici in hopes of regaining political favor.</p>
+                    <p>Machiavelli's philosophy separated politics from ethics and morality, arguing that effective rulers must sometimes act immorally to maintain power and stability. His realist approach to politics was revolutionary.</p>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card">
+                        <h3>Political Realism</h3>
+                        <p>Politics should be studied as it is, not as it ought to be. Power, not morality, is the central concern of political analysis.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>The Ends Justify the Means</h3>
+                        <p>For rulers, the preservation of the state justifies any action. Cruelty used well is better than misplaced mercy.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>It is Better to be Feared</h3>
+                        <p>Rulers should seek to be both feared and loved, but if impossible, it is safer to be feared than loved.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Fortune and Virtù</h3>
+                        <p>Success depends on both fortuna (luck/circumstance) and virtù (skill/prowess). A ruler must adapt to changing circumstances.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Appearances Matter</h3>
+                        <p>People judge by appearances and results. A ruler need not have all good qualities but must appear to possess them.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Republic vs Principality</h3>
+                        <p>In "Discourses," Machiavelli argued that republics are generally superior to principalities for free states, though "The Prince" focused on autocratic rule.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"It is better to be feared than loved, if one cannot be both."</p>
+                        <footer class="quote-author">— The Prince</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"The ends justify the means."</p>
+                        <footer class="quote-author">— Attributed</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item">
+                        <h3>The Prince</h3>
+                        <p>The most famous work on political power, advising rulers on how to acquire and maintain power through effective, if sometimes ruthless, means.</p>
+                    </div>
+                    <div class="work-item">
+                        <h3>Discourses on Livy</h3>
+                        <p>Analysis of the Roman Republic, presenting Machiavelli's republican ideals and contrasting with the monarchical focus of The Prince.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="content-section">
+                <h2 class="section-title">Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-year">1469</div><div class="timeline-content">Born in Florence, Italy</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1498</div><div class="timeline-content">Becomes Secretary of the Florentine Republic</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1512</div><div class="timeline-content">Imprisoned and exiled after Medici return to power</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1513</div><div class="timeline-content">Writes "The Prince"</div></div>
+                    <div class="timeline-item"><div class="timeline-year">1527</div><div class="timeline-content">Dies in Florence</div></div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container"><div class="footer-content"><div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div></div><div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div></div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'machiavelli':{visited:true,date:new Date().toISOString()}}));</script>
+    <script src="../scripts.js"></script>
+    <script src="philosopher-styles.css"></script>
+</body>
+</html>
