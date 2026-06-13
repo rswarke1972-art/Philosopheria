@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Explore - Philosopheria</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
 </head>
 <body>
     <nav class="navbar">
@@ -207,7 +208,7 @@
             const text = document.querySelector('.explore-quote').textContent;
             const author = document.querySelector('.explore-author').textContent;
             navigator.clipboard.writeText(`"${text}" ${author}`).then(() => {
-                alert('Quote copied!');
+                showNotification('Quote copied to clipboard!');
             });
         }
 
@@ -233,8 +234,59 @@
             }).join('');
         }
 
+        function initializeExplorePage() {
+            // Set Philosopher of the Day
+            const phil = getRandomPhilosopher();
+            const philDiv = document.getElementById('philosopherOfDay');
+            if (philDiv && phil) {
+                philDiv.querySelector('.explore-icon').textContent = phil.icon;
+                philDiv.querySelector('.explore-name').textContent = phil.name;
+                philDiv.querySelector('.explore-dates').textContent = phil.dates;
+                philDiv.querySelector('.explore-description').textContent = phil.description;
+                philDiv.querySelector('.explore-btn').href = `philosopher-profiles/${phil.slug}.html`;
+            }
+            
+            // Set Quote of the Day
+            const quote = getRandomQuote();
+            const quoteDiv = document.getElementById('quoteOfDay');
+            if (quoteDiv && quote) {
+                quoteDiv.querySelector('.explore-quote').textContent = quote.text;
+                quoteDiv.querySelector('.explore-author').textContent = '— ' + quote.author;
+            }
+            
+            // Set School of the Day
+            const school = getRandomSchool();
+            const schoolDiv = document.getElementById('schoolOfDay');
+            if (schoolDiv && school) {
+                schoolDiv.querySelector('.explore-icon').textContent = school.icon;
+                schoolDiv.querySelector('.explore-name').textContent = school.name;
+                schoolDiv.querySelector('.explore-description').textContent = school.description;
+                schoolDiv.querySelector('.explore-btn').href = `schools.html#${school.slug}`;
+            }
+            
+            // Set Concept of the Day
+            const concept = getRandomConcept();
+            const conceptDiv = document.getElementById('conceptOfDay');
+            if (conceptDiv && concept) {
+                conceptDiv.querySelector('.explore-icon').textContent = concept.icon;
+                conceptDiv.querySelector('.explore-name').textContent = concept.name;
+                conceptDiv.querySelector('.explore-description').textContent = concept.description;
+                conceptDiv.querySelector('.explore-btn').href = `concepts.html#${concept.slug}`;
+            }
+            
+            // Set Historical Event
+            const ev = getRandomEvent();
+            const eventDiv = document.getElementById('eventOfDay');
+            if (eventDiv && ev) {
+                eventDiv.querySelector('.explore-name').textContent = ev.year;
+                eventDiv.querySelector('.explore-description').textContent = ev.description;
+                eventDiv.querySelector('.explore-btn').href = `philosopher-profiles/${ev.philosopher}.html`;
+            }
+        }
+
         // Initialize
         loadRecentlyViewed();
+        initializeExplorePage();
     </script>
 </body>
 </html>

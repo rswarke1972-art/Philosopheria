@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Compare Philosophers - Philosopheria</title>
     <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
 </head>
 <body>
     <nav class="navbar">
@@ -301,6 +302,9 @@
         }
 
         function findAgreements(phil1, phil2) {
+            if (phil1.name === phil2.name) {
+                return ['Absolute harmony: Comparing a thinker with themselves yields perfect alignment in all philosophical doctrines.'];
+            }
             const agreements = [];
             const b1 = phil1.beliefs.map(b => b.toLowerCase());
             const b2 = phil2.beliefs.map(b => b.toLowerCase());
@@ -325,6 +329,9 @@
         }
 
         function findDifferences(phil1, phil2) {
+            if (phil1.name === phil2.name) {
+                return ['A mind in complete agreement with itself holds no internal contradictions or differences.'];
+            }
             const differences = [];
             const b1 = phil1.beliefs;
             const b2 = phil2.beliefs;

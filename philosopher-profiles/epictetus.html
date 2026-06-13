@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epictetus - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+    <link rel="manifest" href="../manifest.json">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-icon">📜</span>
+                <span class="logo-text">Philosopheria</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#philosophers">Philosophers</a></li>
+                <li><a href="../schools.html">Schools</a></li>
+                <li><a href="../timeline.html">Timeline</a></li>
+                <li><a href="../concepts.html">Concepts</a></li>
+                <li><a href="../quotes.html">Quotes</a></li>
+                <li><a href="../explore.html">Explore</a></li>
+                <li><a href="../compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Philosopher Header -->
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">🏔️</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">Epictetus</h1>
+                    <p class="philosopher-dates">50 - 135 CE</p>
+                    <p class="philosopher-epithet">The Stoic Teacher of Freedom</p>
+                    <div class="philosopher-school">Stoicism</div>
+                </div>
+            </div>
+            <div class="philosopher-actions">
+                <button class="action-btn" onclick="toggleFavorite('Epictetus', this)">☆ Favorite</button>
+                <button class="action-btn" onclick="openReadingMode()">📖 Reading Mode</button>
+                <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> / 
+            <a href="../index.html#philosophers">Philosophers</a> / 
+            <span>Epictetus</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="philosopher-content">
+        <div class="container">
+            <!-- Biography Section -->
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>Epictetus was a Greek Stoic philosopher who lived in the Roman Empire. He was born a slave at Hierapolis, Phrygia (present-day Pamukkale, Turkey) and lived in Rome as the slave of Epaphroditus, a wealthy secretary to Nero.</p>
+                    <p>During his time as a slave, Epictetus was permitted to study Stoic philosophy under Musonius Rufus, one of the greatest Stoic teachers of the era. He eventually secured his freedom, likely after Nero's death, and began teaching philosophy in Rome.</p>
+                    <p>In 89 CE, the emperor Domitian banished all philosophers from Rome. Epictetus moved to Nicopolis in northwestern Greece, where he established a prestigious philosophy school. His lectures attracted students from all over the Roman Empire, including future statesmen and writers.</p>
+                    <p>Like Socrates before him, Epictetus wrote nothing. All of his teachings were transcribed and compiled by his pupil, the historian Arrian, who recorded his lectures in the "Discourses" and summarized his practical wisdom in the "Enchiridion" (Handbook). Epictetus spent his final years in simplicity, living in a small cottage, devoted entirely to the cultivation of moral virtue.</p>
+                </div>
+            </section>
+
+            <!-- Core Ideas -->
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card">
+                        <h3>Dichotomy of Control</h3>
+                        <p>The core tenet of Epictetus's philosophy: some things are in our power (actions, thoughts, desires), and others are not (reputation, wealth, body, other people). True tranquility comes from focusing exclusively on what we can control.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Prohairesis (Moral Choice)</h3>
+                        <p>Epictetus argued that the human essence is our faculty of moral choice. No external force can force us to choose vice or abandon virtue; our choices are entirely ours, making us fundamentally free.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Freedom from Desire</h3>
+                        <p>True freedom is not doing whatever one wants, but conforming our desires to nature. Wanting things outside of our control makes us slaves to fate or those who control those external things.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Acceptance of Fate (Amor Fati)</h3>
+                        <p>He taught that we should not wish for events to happen as we want, but wish for them to happen as they do. By accepting the unfolding of nature, we maintain inner peace.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Famous Quotes -->
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"Some things are in our control and others not. Things in our control are opinion, pursuit, desire, aversion, and, in a word, whatever are our own actions."</p>
+                        <footer class="quote-author">— Enchiridion</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"People are disturbed not by things, but by the views they take of things."</p>
+                        <footer class="quote-author">— Enchiridion</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"Only the educated are free."</p>
+                        <footer class="quote-author">— Discourses</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                </div>
+            </section>
+
+            <!-- Important Works -->
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item">
+                        <h3>Discourses</h3>
+                        <p>A series of transcripts written by Arrian capturing the lectures, discussions, and dialogues of Epictetus with his students on the practical application of Stoic philosophy to daily life.</p>
+                    </div>
+                    <div class="work-item">
+                        <h3>Enchiridion (The Handbook)</h3>
+                        <p>A compilation of short ethical guides, maxims, and lessons from the Discourses. Designed as a practical pocketbook of wisdom for maintaining resilience and mental clarity.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline -->
+            <section class="content-section">
+                <h2 class="section-title">Life Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-year">50 CE</div><div class="timeline-content">Born into slavery in Hierapolis, Phrygia</div></div>
+                    <div class="timeline-item"><div class="timeline-year">60s CE</div><div class="timeline-content">Served in Rome; studied under Stoic teacher Musonius Rufus</div></div>
+                    <div class="timeline-item"><div class="timeline-year">68 CE</div><div class="timeline-content">Secures freedom and begins lecturing in Rome</div></div>
+                    <div class="timeline-item"><div class="timeline-year">89 CE</div><div class="timeline-content">Banished from Rome by Emperor Domitian; moves to Nicopolis, Greece</div></div>
+                    <div class="timeline-item"><div class="timeline-year">90-130 CE</div><div class="timeline-content">Founds and runs his highly popular school of Stoicism in Greece</div></div>
+                    <div class="timeline-item"><div class="timeline-year">135 CE</div><div class="timeline-content">Dies in Nicopolis at around age 85</div></div>
+                </div>
+            </section>
+
+            <!-- Related Philosophers -->
+            <section class="content-section">
+                <h2 class="section-title">Related Philosophers</h2>
+                <div class="related-philosophers">
+                    <a href="socrates.html" class="related-philosopher-card">
+                        <div class="related-icon">🏛️</div>
+                        <h3>Socrates</h3>
+                        <p>His model of inquiry and ethics was a key inspiration for Epictetus</p>
+                    </a>
+                    <a href="spinoza.html" class="related-philosopher-card">
+                        <div class="related-icon">🌿</div>
+                        <h3>Spinoza</h3>
+                        <p>Later rationalist who shared ideas on determinism and acceptance</p>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../schools.html">Schools</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div>
+        </div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'epictetus':{visited:true,date:new Date().toISOString()}}));</script>
+    <script src="../scripts.js"></script>
+</body>
+</html>

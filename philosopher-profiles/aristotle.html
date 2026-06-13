@@ -6,6 +6,7 @@
     <title>Aristotle - Philosopheria</title>
     <link rel="stylesheet" href="../styles.css">
     <link rel="stylesheet" href="philosopher-styles.css">
+    <link rel="manifest" href="../manifest.json">
 </head>
 <body>
     <nav class="navbar">
@@ -39,6 +40,7 @@
             <div class="philosopher-actions">
                 <button class="action-btn" onclick="toggleFavorite('Aristotle', this)">☆ Favorite</button>
                 <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+                            <button class="action-btn" onclick="openReadingMode()">📖 Reading Mode</button>
             </div>
         </div>
     </header>
@@ -177,6 +179,6 @@
     <button class="scroll-to-top" id="scrollToTop">↑</button>
     <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'aristotle':{visited:true,date:new Date().toISOString()}}));</script>
     <script src="../scripts.js"></script>
-    <script src="philosopher-styles.css"></script>
+    
 </body>
 </html>

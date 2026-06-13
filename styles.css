@@ -1903,3 +1903,198 @@ input:focus {
         grid-template-columns: 1fr;
     }
 }
+
+/* ============================================
+   THEME OVERRIDES & SELECTOR STYLES
+   ============================================ */
+
+/* --- Light Parchment Theme --- */
+[data-theme="light-parchment"] {
+    --charcoal: #fcfaf2;
+    --dark-charcoal: #f5f1e8;
+    --parchment: #4a2810;
+    --cream: #1a1a1a;
+    --antique-gold: #8b4513;
+    --bronze: #cd7f32;
+    --soft-gold: #a89880;
+    --warm-brown: #cd7f32;
+    --dark-brown: #e8d4b8;
+    
+    --text-primary: #2c1a0c;
+    --text-secondary: #4a3319;
+    --text-muted: #705435;
+    
+    --accent-primary: #8b4513;
+    --accent-secondary: #cd7f32;
+    --accent-highlight: #d4af37;
+}
+
+[data-theme="light-parchment"] .navbar,
+[data-theme="light-parchment"] .hero,
+[data-theme="light-parchment"] .philosopher-header {
+    background: linear-gradient(135deg, #f5f1e8 0%, #e8d4b8 100%);
+}
+
+[data-theme="light-parchment"] .philosopher-card,
+[data-theme="light-parchment"] .school-card,
+[data-theme="light-parchment"] .concept-card,
+[data-theme="light-parchment"] .quote-card,
+[data-theme="light-parchment"] .content-section,
+[data-theme="light-parchment"] .work-item,
+[data-theme="light-parchment"] .reading-item,
+[data-theme="light-parchment"] .related-philosopher-card {
+    background: #ffffff;
+    box-shadow: 0 4px 10px rgba(74, 40, 16, 0.08);
+}
+
+[data-theme="light-parchment"] .hero-search input {
+    background: #ffffff;
+    color: #2c1a0c;
+}
+
+[data-theme="light-parchment"] .reading-mode {
+    background: rgba(245, 241, 232, 0.95);
+}
+
+[data-theme="light-parchment"] .reading-mode-content {
+    background: #fcfaf2;
+    color: #2c1a0c;
+    border: 2px solid #8b4513;
+}
+
+[data-theme="light-parchment"] .reading-mode-btn {
+    background: #e8d4b8;
+    color: #2c1a0c;
+    border: 1px solid #cd7f32;
+}
+
+[data-theme="light-parchment"] .search-modal {
+    background: rgba(245, 241, 232, 0.95);
+}
+
+[data-theme="light-parchment"] .search-modal-content {
+    background: #fcfaf2;
+    border: 2px solid #8b4513;
+}
+
+[data-theme="light-parchment"] .search-modal-input {
+    background: #ffffff;
+    color: #2c1a0c;
+    border: 2px solid #cd7f32;
+}
+
+/* --- OLED Dark Theme --- */
+[data-theme="oled-dark"] {
+    --charcoal: #050505;
+    --dark-charcoal: #000000;
+    --parchment: #ffffff;
+    --cream: #121212;
+    --antique-gold: #d4af37;
+    --bronze: #cd7f32;
+    --soft-gold: #e5c158;
+    --warm-brown: #1a1a1a;
+    --dark-brown: #0d0d0d;
+    
+    --text-primary: #ffffff;
+    --text-secondary: #cccccc;
+    --text-muted: #888888;
+    
+    --accent-primary: #d4af37;
+    --accent-secondary: #cd7f32;
+    --accent-highlight: #e5c158;
+}
+
+[data-theme="oled-dark"] .navbar,
+[data-theme="oled-dark"] .hero,
+[data-theme="oled-dark"] .philosopher-header {
+    background: #000000;
+    border-bottom: 1px solid #1a1a1a;
+}
+
+[data-theme="oled-dark"] .philosopher-card,
+[data-theme="oled-dark"] .school-card,
+[data-theme="oled-dark"] .concept-card,
+[data-theme="oled-dark"] .quote-card,
+[data-theme="oled-dark"] .content-section,
+[data-theme="oled-dark"] .work-item,
+[data-theme="oled-dark"] .reading-item,
+[data-theme="oled-dark"] .related-philosopher-card {
+    background: #000000;
+    border: 1px solid #222222;
+}
+
+/* --- Royal Velvet Theme --- */
+[data-theme="royal-velvet"] {
+    --charcoal: #1c0d24;
+    --dark-charcoal: #0f0514;
+    --parchment: #f7e6ff;
+    --cream: #2d143c;
+    --antique-gold: #ffd700;
+    --bronze: #e6b800;
+    --soft-gold: #ffeb60;
+    --warm-brown: #4d1a66;
+    --dark-brown: #2e0842;
+    
+    --text-primary: #fcf7ff;
+    --text-secondary: #dfc9e8;
+    --text-muted: #af92be;
+    
+    --accent-primary: #ffd700;
+    --accent-secondary: #e6b800;
+    --accent-highlight: #ffeb60;
+}
+
+[data-theme="royal-velvet"] .navbar,
+[data-theme="royal-velvet"] .hero,
+[data-theme="royal-velvet"] .philosopher-header {
+    background: linear-gradient(135deg, #1c0d24 0%, #0f0514 100%);
+    border-bottom: 1px solid var(--accent-primary);
+}
+
+[data-theme="royal-velvet"] .philosopher-card,
+[data-theme="royal-velvet"] .school-card,
+[data-theme="royal-velvet"] .concept-card,
+[data-theme="royal-velvet"] .quote-card,
+[data-theme="royal-velvet"] .content-section,
+[data-theme="royal-velvet"] .work-item,
+[data-theme="royal-velvet"] .reading-item,
+[data-theme="royal-velvet"] .related-philosopher-card {
+    background: linear-gradient(135deg, #1c0d24 0%, #2d143c 100%);
+    border: 1px solid var(--accent-secondary);
+}
+
+/* --- Theme Selector Styling --- */
+.theme-selector-item {
+    display: flex;
+    align-items: center;
+}
+
+.theme-select {
+    background: var(--charcoal);
+    border: 1px solid var(--bronze);
+    border-radius: var(--radius-md);
+    color: var(--text-primary);
+    padding: 6px 10px;
+    font-size: 0.9rem;
+    font-family: var(--font-sans);
+    cursor: pointer;
+    outline: none;
+    transition: border-color var(--transition-fast), background var(--transition-fast);
+}
+
+.theme-select:hover, .theme-select:focus {
+    border-color: var(--antique-gold);
+}
+
+.theme-select option {
+    background: var(--dark-charcoal);
+    color: var(--text-primary);
+}
+
+@media (max-width: 768px) {
+    .theme-selector-item {
+        justify-content: center;
+        width: 100%;
+        margin-top: var(--spacing-sm);
+    }
+}

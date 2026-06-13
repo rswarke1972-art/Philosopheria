@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marcus Aurelius - Philosopheria</title>
+    <link rel="stylesheet" href="../styles.css">
+    <link rel="stylesheet" href="philosopher-styles.css">
+    <link rel="manifest" href="../manifest.json">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-icon">📜</span>
+                <span class="logo-text">Philosopheria</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../index.html#philosophers">Philosophers</a></li>
+                <li><a href="../schools.html">Schools</a></li>
+                <li><a href="../timeline.html">Timeline</a></li>
+                <li><a href="../concepts.html">Concepts</a></li>
+                <li><a href="../quotes.html">Quotes</a></li>
+                <li><a href="../explore.html">Explore</a></li>
+                <li><a href="../compare.html">Compare</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Philosopher Header -->
+    <header class="philosopher-header">
+        <div class="container">
+            <div class="philosopher-hero">
+                <div class="philosopher-hero-icon">👑</div>
+                <div class="philosopher-hero-info">
+                    <h1 class="philosopher-name">Marcus Aurelius</h1>
+                    <p class="philosopher-dates">121 - 180 CE</p>
+                    <p class="philosopher-epithet">The Stoic Emperor</p>
+                    <div class="philosopher-school">Stoicism</div>
+                </div>
+            </div>
+            <div class="philosopher-actions">
+                <button class="action-btn" onclick="toggleFavorite('Marcus Aurelius', this)">☆ Favorite</button>
+                <button class="action-btn" onclick="openReadingMode()">📖 Reading Mode</button>
+                <button class="action-btn" onclick="shareProfile()">🔤 Share</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <nav class="breadcrumb">
+        <div class="container">
+            <a href="../index.html">Home</a> / 
+            <a href="../index.html#philosophers">Philosophers</a> / 
+            <span>Marcus Aurelius</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="philosopher-content">
+        <div class="container">
+            <!-- Biography Section -->
+            <section class="content-section">
+                <h2 class="section-title">Biography</h2>
+                <div class="content-text">
+                    <p>Marcus Aurelius Antoninus Augustus was Roman emperor from 161 to 180 CE and a prominent Stoic philosopher. He was the last of the rulers traditionally known as the Five Good Emperors, ruling Rome at its peak size and influence.</p>
+                    <p>Born into a wealthy and politically active senatorial family in Rome, Marcus showed a passion for learning and philosophy from his childhood. His intellect caught the attention of the emperor Hadrian, who arranged for Antoninus Pius to adopt him, placing him in line for the imperial throne.</p>
+                    <p>Marcus became emperor in 161 CE. His reign was marked by severe difficulties: the Antonine Plague, economic distress, and constant military campaigns against Germanic tribes on the northern frontier. Despite holding absolute power over the empire, he managed the state with justice, mercy, and devotion to duty.</p>
+                    <p>It was during these gruelling military campaigns on the Danube frontier that Marcus Aurelius wrote his private journal. Never intended for publication, this work, now known as the "Meditations," was his way of reminding himself of Stoic principles to find strength and clarity amidst war and politics. He died of illness in 180 CE, leaving behind a legacy as history's premier example of the Philosopher-King.</p>
+                </div>
+            </section>
+
+            <!-- Core Ideas -->
+            <section class="content-section">
+                <h2 class="section-title">Core Ideas</h2>
+                <div class="ideas-grid">
+                    <div class="idea-card">
+                        <h3>The Inner Citadel</h3>
+                        <p>Marcus believed the human mind is like a fortress (the inner citadel). No matter how chaotic or painful the external world is, the mind can retreat inward, maintain its virtue, and remain unshakeable by external circumstances.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Cosmopolitanism (Universal Brotherhood)</h3>
+                        <p>He argued that all human beings share in the divine logos and are citizens of the same global community. We are designed to work together, like two feet or hands, rather than fight each other.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Transitoriness of Life (Memento Mori)</h3>
+                        <p>Marcus frequently wrote about the fleeting nature of time and fame. Reminding ourselves that we and everyone we know will soon die helps us remain humble and focus on what is truly important today: moral virtue.</p>
+                    </div>
+                    <div class="idea-card">
+                        <h3>Duty and Civic Responsibility</h3>
+                        <p>Unlike some thinkers who retreated from public life, Marcus emphasized active duty. As emperor, he viewed his role not as a privilege, but as a duty to be performed with absolute dedication and without expectation of praise.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Famous Quotes -->
+            <section class="content-section">
+                <h2 class="section-title">Famous Quotes</h2>
+                <div class="quotes-container">
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"You have power over your mind - not outside events. Realize this, and you will find strength."</p>
+                        <footer class="quote-author">— Meditations</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"The happiness of your life depends upon the quality of your thoughts: therefore, guard accordingly, and take care that you entertain no notions unsuitable to virtue and reasonable nature."</p>
+                        <footer class="quote-author">— Meditations</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                    <blockquote class="quote-item">
+                        <p class="quote-text">"Waste no more time arguing about what a good man should be. Be one."</p>
+                        <footer class="quote-author">— Meditations</footer>
+                        <div class="quote-actions">
+                            <button class="quote-action" onclick="copyQuote(this)">📋 Copy</button>
+                            <button class="quote-action" onclick="favoriteQuote(this)">⭐ Favorite</button>
+                        </div>
+                    </blockquote>
+                </div>
+            </section>
+
+            <!-- Important Works -->
+            <section class="content-section">
+                <h2 class="section-title">Important Works</h2>
+                <div class="works-list">
+                    <div class="work-item">
+                        <h3>Meditations</h3>
+                        <p>A collection of 12 books containing Marcus's personal journals, aphorisms, and reflections. Written while on military campaigns, it is a timeless guidebook on self-discipline, mortality, and resilience.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline -->
+            <section class="content-section">
+                <h2 class="section-title">Life Timeline</h2>
+                <div class="timeline">
+                    <div class="timeline-item"><div class="timeline-year">121 CE</div><div class="timeline-content">Born in Rome to Annius Verus and Domitia Lucilla</div></div>
+                    <div class="timeline-item"><div class="timeline-year">138 CE</div><div class="timeline-content">Adopted by Antoninus Pius at the request of Emperor Hadrian</div></div>
+                    <div class="timeline-item"><div class="timeline-year">161 CE</div><div class="timeline-content">Succeeds Antoninus Pius as Emperor, co-ruling with Lucius Verus</div></div>
+                    <div class="timeline-item"><div class="timeline-year">169-180 CE</div><div class="timeline-content">Leads Roman legions in the Marcomannic Wars along the Danube; writes his private journal (Meditations)</div></div>
+                    <div class="timeline-item"><div class="timeline-year">180 CE</div><div class="timeline-content">Dies of illness on campaign in Sirmium (present-day Serbia) at age 58</div></div>
+                </div>
+            </section>
+
+            <!-- Related Philosophers -->
+            <section class="content-section">
+                <h2 class="section-title">Related Philosophers</h2>
+                <div class="related-philosophers">
+                    <a href="epictetus.html" class="related-philosopher-card">
+                        <div class="related-icon">🏔️</div>
+                        <h3>Epictetus</h3>
+                        <p>Epictetus's teachings on control and freedom were a major influence on Marcus</p>
+                    </a>
+                    <a href="plato.html" class="related-philosopher-card">
+                        <div class="related-icon">📜</div>
+                        <h3>Plato</h3>
+                        <p>Marcus served as history's primary realization of Plato's "Philosopher-King"</p>
+                    </a>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section"><h4>Philosopheria</h4><p>Explore Humanity's Greatest Minds</p></div>
+                <div class="footer-section"><h4>Quick Links</h4><ul><li><a href="../index.html">Home</a></li><li><a href="../schools.html">Schools</a></li></ul></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; 2024 Philosopheria</p></div>
+        </div>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop">↑</button>
+    <script>localStorage.setItem('readingProgress', JSON.stringify({...JSON.parse(localStorage.getItem('readingProgress')||'{}'),'marcus-aurelius':{visited:true,date:new Date().toISOString()}}));</script>
+    <script src="../scripts.js"></script>
+</body>
+</html>

@@ -5,6 +5,8 @@
 
 // === Initialize on DOM Load ===
 document.addEventListener('DOMContentLoaded', function() {
+    initializeServiceWorker();
+    initializeThemeSelector();
     initializeStarfield();
     initializeParticles();
     initializeNavigation();
@@ -15,6 +17,19 @@ document.addEventListener('DOMContentLoaded', function() {
     initializeFavorites();
     loadProgress();
 });
+
+// === Service Worker Registration ===
+function initializeServiceWorker() {
+    if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+            const isProfilePage = window.location.pathname.includes('/philosopher-profiles/');
+            const swPath = isProfilePage ? '../sw.js' : './sw.js';
+            navigator.serviceWorker.register(swPath)
+                .then(reg => console.log('Service Worker registered successfully:', reg.scope))
+                .catch(err => console.error('Service Worker registration failed:', err));
+        });
+    }
+}
 
 // === Starfield Animation ===
 function initializeStarfield() {
@@ -195,17 +210,6 @@ function createSearchModal() {
     
     const searchInput = modal.querySelector('#searchInput');
     searchInput.addEventListener('input', debounce(handleSearch, 300));
-    
-    // Open search with Ctrl+K or Cmd+K
-    document.addEventListener('keydown', (e) => {
-        if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
-            e.preventDefault();
-            openSearchModal();
-        }
-        if (e.key === 'Escape') {
-            closeSearchModal();
-        }
-    });
 }
 
 function openSearchModal() {
@@ -233,6 +237,8 @@ function handleSearch(query) {
 function performSearch(query) {
     const lowercaseQuery = query.toLowerCase();
     const results = [];
+    const isProfilePage = window.location.pathname.includes('/philosopher-profiles/');
+    const basePath = isProfilePage ? '../' : '';
     
     // Search philosophers
     philosophersData.forEach(philosopher => {
@@ -242,7 +248,7 @@ function performSearch(query) {
             results.push({
                 type: 'Philosopher',
                 title: philosopher.name,
-                url: `philosopher-profiles/${philosopher.slug}.html`,
+                url: `${basePath}philosopher-profiles/${philosopher.slug}.html`,
                 excerpt: philosopher.brief
             });
         }
@@ -255,7 +261,7 @@ function performSearch(query) {
             results.push({
                 type: 'School',
                 title: school.name,
-                url: `schools.html#${school.slug}`,
+                url: `${basePath}schools.html#${school.slug}`,
                 excerpt: school.overview
             });
         }
@@ -268,7 +274,7 @@ function performSearch(query) {
             results.push({
                 type: 'Concept',
                 title: concept.name,
-                url: `concepts.html#${concept.slug}`,
+                url: `${basePath}concepts.html#${concept.slug}`,
                 excerpt: concept.description
             });
         }
@@ -281,7 +287,7 @@ function performSearch(query) {
             results.push({
                 type: 'Quote',
                 title: quote.author,
-                url: `philosopher-profiles/${quote.slug}.html`,
+                url: `${basePath}philosopher-profiles/${quote.slug}.html`,
                 excerpt: quote.text
             });
         }
@@ -429,6 +435,44 @@ let isReading = false;
 let readingSpeed = 1;
 
 function openReadingMode(content, title) {
+    // If content or title are not provided (e.g. called from button click on profile page), extract dynamically from DOM
+    if (!content) {
+        const bioEl = document.querySelector('.content-text');
+        if (bioEl) {
+            const bioSections = document.querySelectorAll('.content-section');
+            let accumulatedContent = '';
+            bioSections.forEach(section => {
+                const sectTitle = section.querySelector('.section-title');
+                const sectText = section.querySelector('.content-text');
+                const sectGrid = section.querySelector('.ideas-grid, .quotes-container, .works-list, .timeline, .influence-content, .reading-list');
+                
+                if (sectTitle) {
+                    accumulatedContent += `<h3>${sectTitle.textContent}</h3>`;
+                }
+                if (sectText) {
+                    accumulatedContent += sectText.innerHTML;
+                } else if (sectGrid) {
+                    // Convert grid layouts to paragraphs so TTS can read them smoothly
+                    const items = sectGrid.querySelectorAll('.idea-card, .quote-item, .work-item, .timeline-item, .influence-item, .reading-item');
+                    if (items.length > 0) {
+                        items.forEach(item => {
+                            accumulatedContent += `<p><strong>${item.querySelector('h3, .timeline-year')?.textContent || ''}</strong>: ${item.querySelector('p, .timeline-content')?.textContent || ''}</p>`;
+                        });
+                    } else {
+                        accumulatedContent += sectGrid.innerHTML;
+                    }
+                }
+            });
+            content = accumulatedContent || bioEl.innerHTML;
+        } else {
+            content = 'No biography text found on this page.';
+        }
+    }
+    if (!title) {
+        const nameEl = document.querySelector('.philosopher-name');
+        title = nameEl ? nameEl.textContent : 'Reading Mode';
+    }
+
     const readingMode = document.createElement('div');
     readingMode.className = 'reading-mode';
     readingMode.innerHTML = `
@@ -595,6 +639,44 @@ function debounce(func, wait) {
     };
 }
 
+// === Theme Selector ===
+function initializeThemeSelector() {
+    const navMenu = document.querySelector('.nav-menu');
+    if (!navMenu) return;
+    
+    if (!document.getElementById('themeSelector')) {
+        const themeLi = document.createElement('li');
+        themeLi.className = 'theme-selector-item';
+        themeLi.innerHTML = `
+            <select id="themeSelector" class="theme-select" aria-label="Select theme">
+                <option value="dark-academia">📜 Academia</option>
+                <option value="light-parchment">📖 Parchment</option>
+                <option value="oled-dark">🌌 OLED Dark</option>
+                <option value="royal-velvet">👑 Royal Velvet</option>
+            </select>
+        `;
+        navMenu.appendChild(themeLi);
+    }
+    
+    const themeSelector = document.getElementById('themeSelector');
+    if (themeSelector) {
+        const savedTheme = localStorage.getItem('appTheme') || 'dark-academia';
+        themeSelector.value = savedTheme;
+        applyTheme(savedTheme);
+        
+        themeSelector.addEventListener('change', (e) => {
+            const selectedTheme = e.target.value;
+            localStorage.setItem('appTheme', selectedTheme);
+            applyTheme(selectedTheme);
+            showNotification(`Theme changed to ${selectedTheme.replace('-', ' ')}!`);
+        });
+    }
+}
+
+function applyTheme(theme) {
+    document.documentElement.setAttribute('data-theme', theme);
+}
+
 // === Data ===
 const philosophersData = [
     { name: 'Socrates', slug: 'socrates', brief: 'Father of Western philosophy', ideas: ['Socratic method', 'Ethics', 'Knowledge'], quotes: ['The unexamined life is not worth living'] },
@@ -612,7 +694,10 @@ const philosophersData = [
     { name: 'Jean-Jacques Rousseau', slug: 'rousseau', brief: 'Social contract theory', ideas: ['Social Contract', 'Natural Man', 'Education'], quotes: ['Man is born free, and everywhere he is in chains'] },
     { name: 'Karl Marx', slug: 'marx', brief: 'Historical materialism', ideas: ['Communism', 'Class struggle', 'Capitalism'], quotes: ['Workers of the world, unite!'] },
     { name: 'John Locke', slug: 'locke', brief: 'Tabula rasa and rights', ideas: ['Tabula Rasa', 'Natural Rights', 'Liberalism'], quotes: ['Life, liberty, and property'] },
-    { name: 'Arthur Schopenhauer', slug: 'schopenhauer', brief: 'Will and suffering', ideas: ['Will', 'Suffering', 'Pessimism'], quotes: ['Life is a business that does not cover the costs'] }
+    { name: 'Arthur Schopenhauer', slug: 'schopenhauer', brief: 'Will and suffering', ideas: ['Will', 'Suffering', 'Pessimism'], quotes: ['Life is a business that does not cover the costs'] },
+    { name: 'Epictetus', slug: 'epictetus', brief: 'Stoic teacher of freedom', ideas: ['Dichotomy of control', 'Moral choice', 'Freedom'], quotes: ['Some things are in our control and others not'] },
+    { name: 'Marcus Aurelius', slug: 'marcus-aurelius', brief: 'The Stoic Emperor', ideas: ['Inner citadel', 'Memento mori', 'Duty'], quotes: ['You have power over your mind - not outside events'] },
+    { name: 'Seneca', slug: 'seneca', brief: 'The Stoic Statesman', ideas: ['Shortness of life', 'Adversity', 'Time'], quotes: ['We suffer more often in imagination than in reality'] }
 ];
 
 const schoolsData = [
