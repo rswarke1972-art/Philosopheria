@@ -3,9 +3,36 @@
    Interactive Features and Animations
    ============================================ */
 
+// === Top-level PWA Install Prompt Capture (Conjectura Style) ===
+let deferredPhilosopheriaPrompt = null;
+
+window.addEventListener('beforeinstallprompt', (e) => {
+    e.preventDefault();
+    deferredPhilosopheriaPrompt = e;
+    const installBtns = [
+        document.getElementById('pwa-install-btn'),
+        document.getElementById('hero-install-btn')
+    ].filter(Boolean);
+    installBtns.forEach(btn => btn.classList.remove('hide'));
+    if (window.location.search.includes('install=true') || window.location.hash.includes('install')) {
+        deferredPhilosopheriaPrompt.prompt();
+    }
+});
+
+window.addEventListener('appinstalled', () => {
+    deferredPhilosopheriaPrompt = null;
+    const installBtns = [
+        document.getElementById('pwa-install-btn'),
+        document.getElementById('hero-install-btn')
+    ].filter(Boolean);
+    installBtns.forEach(btn => btn.classList.add('hide'));
+    console.log('Philosopheria PWA was installed successfully');
+});
+
 // === Initialize on DOM Load ===
 document.addEventListener('DOMContentLoaded', function() {
     initializeServiceWorker();
+    initializePwaInstall();
     initializeThemeSelector();
     initializeStarfield();
     initializeParticles();
@@ -23,12 +50,39 @@ function initializeServiceWorker() {
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
             const isProfilePage = window.location.pathname.includes('/philosopher-profiles/');
-            const swPath = isProfilePage ? '../sw.js' : './sw.js';
+            const swPath = isProfilePage ? '../sw.js' : 'sw.js';
             navigator.serviceWorker.register(swPath)
-                .then(reg => console.log('Service Worker registered successfully:', reg.scope))
-                .catch(err => console.error('Service Worker registration failed:', err));
+                .then(reg => console.log('Philosopheria Service Worker registered:', reg.scope))
+                .catch(err => console.error('Philosopheria Service Worker registration failed:', err));
         });
     }
+}
+
+// === PWA Install Prompt Handler ===
+function initializePwaInstall() {
+    const installBtns = [
+        document.getElementById('pwa-install-btn'),
+        document.getElementById('hero-install-btn')
+    ].filter(Boolean);
+
+    if (deferredPhilosopheriaPrompt) {
+        installBtns.forEach(btn => btn.classList.remove('hide'));
+    }
+
+    installBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            if (deferredPhilosopheriaPrompt) {
+                deferredPhilosopheriaPrompt.prompt();
+                deferredPhilosopheriaPrompt.userChoice.then((choiceResult) => {
+                    if (choiceResult.outcome === 'accepted') {
+                        console.log('User accepted Philosopheria PWA install prompt');
+                    }
+                    deferredPhilosopheriaPrompt = null;
+                    installBtns.forEach(b => b.classList.add('hide'));
+                });
+            }
+        });
+    });
 }
 
 // === Starfield Animation ===
